@@ -641,6 +641,25 @@
    }
   },
   {
+   "id": "lab:simulation/fly-and-model-3d",
+   "type": "Simulation",
+   "label": {
+    "ko": "3차원 비교: 살아 있는 초파리와 눈 회로 모델",
+    "en": "3D comparison of a walking fly and the visual circuit model"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#live",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
    "id": "lab:work/dorkenwald2024neuronal",
    "type": "Work",
    "label": {
@@ -881,6 +900,66 @@
    "source": []
   },
   {
+   "id": "lab:work/maisak2013directional",
+   "type": "Work",
+   "label": {
+    "ko": "Maisak 외 (2013)",
+    "en": "A directional tuning map of Drosophila elementary motion detectors"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#export",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": []
+  },
+  {
+   "id": "lab:work/wangchen2026precise",
+   "type": "Work",
+   "label": {
+    "ko": "Wang-Chen 외 (2026)",
+    "en": "Precise kinematic and muscle recording in freely behaving flies enabled by closed-loop tracking and annotation-free pose estimation"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#export",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": []
+  },
+  {
+   "id": "lab:work/schlegel2024whole",
+   "type": "Work",
+   "label": {
+    "ko": "Schlegel 외 (2024)",
+    "en": "Whole-brain annotation and multi-connectome cell typing of Drosophila"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#export",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": []
+  },
+  {
    "id": "lab:claim/fly-brain-139255",
    "type": "Claim",
    "label": {
@@ -1101,6 +1180,31 @@
    "source": [
     {
      "ref": "aimon2023global",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/four-subtypes-four-directions",
+   "type": "Claim",
+   "label": {
+    "ko": "T4와 T5의 네 종류는 네 방향의 움직임을 나눠 맡는다",
+    "en": "Four T4 and T5 subtypes are tuned to four cardinal directions"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#live",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": [
+    {
+     "ref": "maisak2013directional",
      "loc": ""
     }
    ]
@@ -1595,6 +1699,20 @@
    "confidence": "high"
   },
   {
+   "s": "lab:claim/four-subtypes-four-directions",
+   "p": "lab:supports",
+   "o": "lab:bio/t4-t5-neurons",
+   "anchor": "#live",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/four-subtypes-four-directions",
+   "p": "lab:assertedIn",
+   "o": "lab:work/maisak2013directional",
+   "anchor": "#live",
+   "confidence": "high"
+  },
+  {
    "s": "lab:method/leaky-integrate-and-fire",
    "p": "lab:demonstratedBy",
    "o": "lab:simulation/two-pulses",
@@ -1641,6 +1759,41 @@
    "p": "lab:demonstratedBy",
    "o": "lab:simulation/walking-brain",
    "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/connectome-constrained-network",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/fly-and-model-3d",
+   "anchor": "#live",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/behavioral-state",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/fly-and-model-3d",
+   "anchor": "#live",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:bio/t4-t5-neurons",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/fly-and-model-3d",
+   "anchor": "#live",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:simulation/fly-and-model-3d",
+   "p": "lab:assertedIn",
+   "o": "lab:work/wangchen2026precise",
+   "anchor": "#live",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/connectome",
+   "p": "lab:assertedIn",
+   "o": "lab:work/schlegel2024whole",
+   "anchor": "#live",
    "confidence": "high"
   },
   {

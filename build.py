@@ -58,7 +58,7 @@ head = '''<!DOCTYPE html>
 %s
 </head><body>
 ''' % (T, D, T, D, U, og, rd('src/style.css'), pxfix)
-js = 'var SPRITE=' + json.dumps({k: v for k, v in S.items() if tuple(k.split('_')) in need}) + ';document.querySelectorAll("img[data-sp]").forEach(function(i){i.src=SPRITE[i.dataset.sp]});\n' + rd('src/toy.js') + app
+js = 'var SPRITE=' + json.dumps({k: v for k, v in S.items() if tuple(k.split('_')) in need}) + ';document.querySelectorAll("img[data-sp]").forEach(function(i){i.src=SPRITE[i.dataset.sp]});\n' + 'var FLY3D=' + rd('assets/fly3d.json') + ';var EYE3D=' + rd('assets/eye3d.json') + ';\n' + rd('src/toy.js') + app + rd('src/three.js')
 out = os.path.join(R, 'index.html'); open(out, 'w', encoding='utf-8').write(head + body + '<script>\n' + js + '</script>\n</body></html>\n')
 K = os.path.join(R, 'tools')
 subprocess.check_call([sys.executable, K + '/retrofit.py', out, '--kg', R + '/kg/kg.json', '--refs', R + '/kg/refs.json', '--meta', R + '/kg/meta.json', '--js', 'inline', '-o', out])

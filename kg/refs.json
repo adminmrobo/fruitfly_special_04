@@ -407,5 +407,115 @@
    "checkedBy": "웹 검색 2027-01-01",
    "html": "Dr. Rahul Saha 표기 영상, “Biological neuron vs AI neuron: Part 2” (Facebook, 13초). ① 단계의 손계산 숫자를 이 영상의 화면에서 가져와 다시 계산했다."
   }
+ },
+ {
+  "id": "maisak2013directional",
+  "type": "article-journal",
+  "title": "A directional tuning map of Drosophila elementary motion detectors",
+  "author": [
+   {
+    "family": "Maisak",
+    "given": "Matthew S."
+   },
+   {
+    "literal": "et al."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "volume": "500",
+  "page": "212–216",
+  "DOI": "10.1038/nature12320",
+  "lab": {
+   "role": "data",
+   "verified": {
+    "title": true,
+    "authors": true,
+    "year": true,
+    "doi": true,
+    "pages": true
+   },
+   "checkedBy": "웹 검색 2027-01-01",
+   "html": "Maisak 외 (2013). A directional tuning map of Drosophila elementary motion detectors. <i>Nature</i> 500, 212–216. <a href=\"https://doi.org/10.1038/nature12320\">doi:10.1038/nature12320</a>"
+  }
+ },
+ {
+  "id": "wangchen2026precise",
+  "type": "article",
+  "title": "Precise kinematic and muscle recording in freely behaving flies enabled by closed-loop tracking and annotation-free pose estimation",
+  "author": [
+   {
+    "family": "Wang-Chen",
+    "given": "Sibo"
+   },
+   {
+    "literal": "et al."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": "bioRxiv",
+  "DOI": "10.64898/2026.03.11.711180",
+  "note": "걸음 기록의 출처. 자료 파일은 FlyGym 저장소(Apache-2.0)",
+  "lab": {
+   "role": "data",
+   "verified": {
+    "title": true,
+    "authors": true,
+    "year": true,
+    "doi": true,
+    "pages": false
+   },
+   "checkedBy": "웹 검색 2027-01-01",
+   "html": "Wang-Chen 외 (2026). Precise kinematic and muscle recording in freely behaving flies enabled by closed-loop tracking and annotation-free pose estimation. <i>bioRxiv</i>. <a href=\"https://doi.org/10.64898/2026.03.11.711180\">doi:10.64898/2026.03.11.711180</a>"
+  }
+ },
+ {
+  "id": "schlegel2024whole",
+  "type": "article-journal",
+  "title": "Whole-brain annotation and multi-connectome cell typing of Drosophila",
+  "author": [
+   {
+    "family": "Schlegel",
+    "given": "Philipp"
+   },
+   {
+    "literal": "et al."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "volume": "634",
+  "page": "139–152",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/39358521/",
+  "lab": {
+   "role": "data",
+   "verified": {
+    "title": true,
+    "authors": true,
+    "year": true,
+    "doi": false,
+    "pages": true
+   },
+   "checkedBy": "웹 검색 2027-01-01",
+   "html": "Schlegel 외 (2024). Whole-brain annotation and multi-connectome cell typing of Drosophila. <i>Nature</i> 634, 139–152. <a href=\"https://pubmed.ncbi.nlm.nih.gov/39358521/\">원문 보기</a>"
+  }
  }
 ]
