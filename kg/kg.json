@@ -660,6 +660,25 @@
    "match": []
   },
   {
+   "id": "lab:simulation/real-neuron-voltage",
+   "type": "Simulation",
+   "label": {
+    "ko": "실제 뉴런 보기: 모양 위에서 번지는 전압",
+    "en": "Voltage spread on a reconstructed fly neuron"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#realneuron",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
    "id": "lab:work/dorkenwald2024neuronal",
    "type": "Work",
    "label": {
@@ -960,6 +979,46 @@
    "source": []
   },
   {
+   "id": "lab:work/scheffer2020connectome",
+   "type": "Work",
+   "label": {
+    "ko": "Scheffer 외 (2020)",
+    "en": "A connectome and analysis of the adult Drosophila central brain"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#export",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": []
+  },
+  {
+   "id": "lab:work/gouwens2009signal",
+   "type": "Work",
+   "label": {
+    "ko": "Gouwens, Wilson (2009)",
+    "en": "Signal propagation in Drosophila central neurons"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#export",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": []
+  },
+  {
    "id": "lab:claim/fly-brain-139255",
    "type": "Claim",
    "label": {
@@ -1205,6 +1264,31 @@
    "source": [
     {
      "ref": "maisak2013directional",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/spike-starts-near-axon",
+   "type": "Claim",
+   "label": {
+    "ko": "초파리 후각 신경세포에서 쏘는 신호는 세포 몸이 아니라 축삭이 시작되는 자리에서 생긴다",
+    "en": "Spikes start in the proximal axon, away from the soma"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#realneuron",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": [
+    {
+     "ref": "gouwens2009signal",
      "loc": ""
     }
    ]
@@ -1713,6 +1797,20 @@
    "confidence": "high"
   },
   {
+   "s": "lab:claim/spike-starts-near-axon",
+   "p": "lab:supports",
+   "o": "lab:concept/spike",
+   "anchor": "#realneuron",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/spike-starts-near-axon",
+   "p": "lab:assertedIn",
+   "o": "lab:work/gouwens2009signal",
+   "anchor": "#realneuron",
+   "confidence": "high"
+  },
+  {
    "s": "lab:method/leaky-integrate-and-fire",
    "p": "lab:demonstratedBy",
    "o": "lab:simulation/two-pulses",
@@ -1780,6 +1878,27 @@
    "p": "lab:demonstratedBy",
    "o": "lab:simulation/fly-and-model-3d",
    "anchor": "#live",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/spike",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/real-neuron-voltage",
+   "anchor": "#realneuron",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/leaky-integrate-and-fire",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/real-neuron-voltage",
+   "anchor": "#realneuron",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:simulation/real-neuron-voltage",
+   "p": "lab:assertedIn",
+   "o": "lab:work/scheffer2020connectome",
+   "anchor": "#realneuron",
    "confidence": "high"
   },
   {

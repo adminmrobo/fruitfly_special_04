@@ -517,5 +517,81 @@
    "checkedBy": "웹 검색 2027-01-01",
    "html": "Schlegel 외 (2024). Whole-brain annotation and multi-connectome cell typing of Drosophila. <i>Nature</i> 634, 139–152. <a href=\"https://pubmed.ncbi.nlm.nih.gov/39358521/\">원문 보기</a>"
   }
+ },
+ {
+  "id": "scheffer2020connectome",
+  "type": "article-journal",
+  "title": "A connectome and analysis of the adult Drosophila central brain",
+  "author": [
+   {
+    "family": "Scheffer",
+    "given": "Louis K."
+   },
+   {
+    "literal": "et al."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "eLife",
+  "volume": "9",
+  "page": "e57443",
+  "DOI": "10.7554/eLife.57443",
+  "note": "실제 뉴런의 모양과 시냅스 자리. 자료 파일은 navis 꾸러미에 든 예시 세포",
+  "lab": {
+   "role": "data",
+   "verified": {
+    "title": true,
+    "authors": true,
+    "year": true,
+    "doi": true,
+    "pages": true
+   },
+   "checkedBy": "웹 검색 2027-01-01",
+   "html": "Scheffer 외 (2020). A connectome and analysis of the adult Drosophila central brain. <i>eLife</i> 9, e57443. <a href=\"https://doi.org/10.7554/eLife.57443\">doi:10.7554/eLife.57443</a>"
+  }
+ },
+ {
+  "id": "gouwens2009signal",
+  "type": "article-journal",
+  "title": "Signal propagation in Drosophila central neurons",
+  "author": [
+   {
+    "family": "Gouwens",
+    "given": "Nathan W."
+   },
+   {
+    "family": "Wilson",
+    "given": "Rachel I."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "container-title": "The Journal of Neuroscience",
+  "volume": "29(19)",
+  "page": "6239–6249",
+  "DOI": "10.1523/JNEUROSCI.0764-09.2009",
+  "lab": {
+   "role": "data",
+   "verified": {
+    "title": true,
+    "authors": true,
+    "year": true,
+    "doi": true,
+    "pages": true
+   },
+   "checkedBy": "웹 검색 2027-01-01",
+   "html": "Gouwens, Wilson (2009). Signal propagation in Drosophila central neurons. <i>The Journal of Neuroscience</i> 29(19), 6239–6249. <a href=\"https://doi.org/10.1523/JNEUROSCI.0764-09.2009\">doi:10.1523/JNEUROSCI.0764-09.2009</a>"
+  }
  }
 ]
