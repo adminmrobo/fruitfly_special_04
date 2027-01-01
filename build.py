@@ -4,16 +4,17 @@
 import base64, json, os, re, subprocess, sys
 R = os.path.dirname(os.path.abspath(__file__)); rd = lambda p: open(os.path.join(R, p), encoding='utf-8').read()
 body, app = rd('src/body.html'), rd('src/app.js')
-NAMES = {'doc': '박사', 'asst': '조수 하루', 'fly': '초파리 연구원', 'robo': '주판봇', 'sia': '인턴 시아', 'moa': '인턴 모아'}
+NAMES = {'doc': '박사', 'asst': '조수 하루', 'fly': '초파리 연구원', 'robo': '주판봇', 'sia': '인턴 시아', 'moa': '인턴 모아', 'x1': 'X1', 'x2': 'X2', 'x3': 'X3'}
 used = set(re.findall(r'\{\{say:(\w+):(\w+):', body)); need = {(w, m, '96') for w, m in used}
 need |= set(re.findall(r'\{\{img:(\w+):(\w+):(\d+)\}\}', body))
 need |= {('fly', m, '192') for m in ('point', 'arms', 'type')} | {('robo', m, '192') for m in ('coin', 'wow', 'happy')} | {('doc', 'judge', '96'), ('asst', 'report', '96')}
-COVER = [('asst', 'report'), ('fly', 'magnify'), ('doc', 'front'), ('robo', 'coin')]; need |= {(w, m, '192') for w, m in COVER}
+need |= {(w, m, '96') for w, ms in {'sia': 'smile proud shock', 'moa': 'smile cheer shock', 'x1': 'e13 e01 e24 e09', 'x2': 'e13 e01 e24 e09', 'x3': 'e13 e01 e04'}.items() for m in ms.split()}
+COVER = [('sia', 'smile'), ('x1', 'e13'), ('asst', 'report'), ('fly', 'magnify'), ('doc', 'front'), ('robo', 'coin'), ('x3', 'e13'), ('x2', 'e13'), ('moa', 'smile')]; need |= {(w, m, '192') for w, m in COVER}
 sp_path = os.path.join(R, 'assets/sprites.json')
 if '--pack' in sys.argv:
     P = sys.argv[sys.argv.index('--pack') + 1]; mp = json.load(open(P + '/expression_map.json', encoding='utf-8')); S = {}
     for w, m, s in sorted(need):
-        k = mp[w + '_' + m]['key']; f = [os.path.join(d, x) for d, _, fs in os.walk('%s/webp/%s' % (P, s)) for x in fs if x.startswith(k + '.') or x == k + '.webp'][0]
+        k = mp.get(w + '_' + m, {'key': w + '_' + m})['key']; f = [os.path.join(d, x) for d, _, fs in os.walk('%s/webp/%s' % (P, s)) for x in fs if x.startswith(k + '.') or x == k + '.webp'][0]
         S['%s_%s_%s' % (w, m, s)] = 'data:image/webp;base64,' + base64.b64encode(open(f, 'rb').read()).decode()
     json.dump(S, open(sp_path, 'w'))
 S = json.load(open(sp_path)); miss = [k for k in need if '_'.join(k) not in S]; assert not miss, miss
@@ -24,7 +25,7 @@ body = re.sub(r'\{\{(\d+)\}\}', r'<a class="fn" href="#ref\1">[\1]</a>', body)
 GL = json.loads(rd('src/gloss.json')); body = re.sub(r'\[\[(.*?)\]\]', lambda q: '<button class="jt" type="button" data-t="%s">%s</button>' % (q[1], q[1]) if q[1] in GL else sys.exit('용어 없음: ' + q[1]), body)
 def cover():
     f = os.path.join(R, 'assets/img/cover_04.webp')
-    if os.path.exists(f): return '<img src="assets/img/cover_04.webp" width="1600" height="900" fetchpriority="high" decoding="async" alt="초파리 연구원이 자기 뇌 지도를 펼쳐 보이고 박사, 조수 하루, 주판봇이 들여다보는 픽셀 그림">'
+    if os.path.exists(f): return '<img src="assets/img/cover_04.webp" width="1600" height="900" fetchpriority="high" decoding="async" alt="초파리 연구원이 자기 뇌 지도를 펼쳐 보이고 연구실 식구들이 둘러서서 들여다보는 픽셀 그림">'
     # 대체 표지: 네모 격자로 그린 초파리 뇌 지도(왼쪽)와 이어진 점 그림(오른쪽)
     b = ['....oo......oo....', '..oooooo..oooooo..', '.ooggoooooooooggo.', 'ooogoogooooogoogoo', 'oogooooggggooooogo', 'ooogoogoooogoogooo', '.ooggoooggoooggoo.', '..ooooo.oo.ooooo..', '....o...oo...o....']
     n = ['g.....m.....r', '.\\..//.\\..//.', '..gggmmmmrr..', './/.\\.//.\\...', 'g.....m.....r', '..\\..//.\\....', '...ggm...mr..', './/....\\.....', 'g.....m......']
