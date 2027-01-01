@@ -1,0 +1,411 @@
+[
+ {
+  "id": "dorkenwald2024neuronal",
+  "type": "article-journal",
+  "title": "Neuronal wiring diagram of an adult brain",
+  "author": [
+   {
+    "family": "Dorkenwald",
+    "given": "Sven"
+   },
+   {
+    "literal": "et al."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "volume": "634",
+  "page": "124–138",
+  "DOI": "10.1038/s41586-024-07558-y",
+  "lab": {
+   "role": "data",
+   "verified": {
+    "title": true,
+    "authors": true,
+    "year": true,
+    "doi": true,
+    "pages": true
+   },
+   "checkedBy": "웹 검색 2027-01-01",
+   "html": "Dorkenwald 외 (2024). Neuronal wiring diagram of an adult brain. <i>Nature</i> 634, 124–138. <a href=\"https://doi.org/10.1038/s41586-024-07558-y\">doi:10.1038/s41586-024-07558-y</a>"
+  }
+ },
+ {
+  "id": "cambridge2024map",
+  "type": "webpage",
+  "title": "First map of every neuron in an adult fly brain complete",
+  "author": [
+   {
+    "literal": "University of Cambridge"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "University of Cambridge",
+  "URL": "https://www.cam.ac.uk/research/news/first-map-of-every-neuron-in-an-adult-fly-brain-complete",
+  "lab": {
+   "role": "data",
+   "verified": {
+    "title": true,
+    "authors": true,
+    "year": true,
+    "doi": false,
+    "pages": false
+   },
+   "checkedBy": "웹 검색 2027-01-01",
+   "html": "University of Cambridge (2024). First map of every neuron in an adult fly brain complete. <i>University of Cambridge</i>. <a href=\"https://www.cam.ac.uk/research/news/first-map-of-every-neuron-in-an-adult-fly-brain-complete\">원문 보기</a>"
+  }
+ },
+ {
+  "id": "lappalainen2024connectome",
+  "type": "article-journal",
+  "title": "Connectome-constrained networks predict neural activity across the fly visual system",
+  "author": [
+   {
+    "family": "Lappalainen",
+    "given": "Janne K."
+   },
+   {
+    "literal": "et al."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "volume": "634",
+  "page": "1132–1140",
+  "DOI": "10.1038/s41586-024-07939-3",
+  "lab": {
+   "role": "primary",
+   "verified": {
+    "title": true,
+    "authors": true,
+    "year": true,
+    "doi": true,
+    "pages": true
+   },
+   "checkedBy": "웹 검색 2027-01-01",
+   "html": "Lappalainen 외 (2024). Connectome-constrained networks predict neural activity across the fly visual system. <i>Nature</i> 634, 1132–1140. <a href=\"https://doi.org/10.1038/s41586-024-07939-3\">doi:10.1038/s41586-024-07939-3</a>"
+  }
+ },
+ {
+  "id": "lappalainen2023preprint",
+  "type": "article",
+  "title": "Connectome-constrained deep mechanistic networks predict neural responses across the fly visual system at single-neuron resolution",
+  "author": [
+   {
+    "family": "Lappalainen",
+    "given": "Janne K."
+   },
+   {
+    "literal": "et al."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "bioRxiv",
+  "DOI": "10.1101/2023.03.11.532232",
+  "note": "3번 논문의 사전 공개판. 뉴런 수와 값의 내역은 이 판에서 확인",
+  "lab": {
+   "role": "data",
+   "verified": {
+    "title": true,
+    "authors": true,
+    "year": true,
+    "doi": true,
+    "pages": false
+   },
+   "checkedBy": "웹 검색 2027-01-01",
+   "html": "Lappalainen 외 (2023). Connectome-constrained deep mechanistic networks predict neural responses across the fly visual system at single-neuron resolution. <i>bioRxiv</i>. <a href=\"https://doi.org/10.1101/2023.03.11.532232\">doi:10.1101/2023.03.11.532232</a> (3번의 사전 공개판. 뉴런 수와 값의 내역은 이 판에서 확인)"
+  }
+ },
+ {
+  "id": "shiu2024drosophila",
+  "type": "article-journal",
+  "title": "A Drosophila computational brain model reveals sensorimotor processing",
+  "author": [
+   {
+    "family": "Shiu",
+    "given": "Philip K."
+   },
+   {
+    "literal": "et al."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "volume": "634",
+  "page": "210–219",
+  "DOI": "10.1038/s41586-024-07763-9",
+  "lab": {
+   "role": "background",
+   "verified": {
+    "title": true,
+    "authors": true,
+    "year": true,
+    "doi": true,
+    "pages": true
+   },
+   "checkedBy": "웹 검색 2027-01-01",
+   "html": "Shiu 외 (2024). A Drosophila computational brain model reveals sensorimotor processing. <i>Nature</i> 634, 210–219. <a href=\"https://doi.org/10.1038/s41586-024-07763-9\">doi:10.1038/s41586-024-07763-9</a>"
+  }
+ },
+ {
+  "id": "bahl2015role",
+  "type": "thesis",
+  "title": "The role of direction-selective visual interneurons T4 and T5 in Drosophila orientation behavior",
+  "author": [
+   {
+    "family": "Bahl",
+    "given": "Armin"
+   }
+  ],
+  "container-title": "Ludwig-Maximilians-Universität München",
+  "URL": "https://edoc.ub.uni-muenchen.de/18047/1/Bahl_Armin.pdf",
+  "lab": {
+   "role": "data",
+   "verified": {
+    "title": true,
+    "authors": true,
+    "year": false,
+    "doi": false,
+    "pages": false
+   },
+   "checkedBy": "웹 검색 2027-01-01",
+   "html": "Bahl (학위논문). The role of direction-selective visual interneurons T4 and T5 in Drosophila orientation behavior. <i>Ludwig-Maximilians-Universität München</i>. <a href=\"https://edoc.ub.uni-muenchen.de/18047/1/Bahl_Armin.pdf\">원문 보기</a>"
+  }
+ },
+ {
+  "id": "mano2023long",
+  "type": "article-journal",
+  "title": "Long-timescale anti-directional rotation in Drosophila optomotor behavior",
+  "author": [
+   {
+    "family": "Mano",
+    "given": "Omer"
+   },
+   {
+    "literal": "et al."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "eLife",
+  "volume": "12",
+  "page": "e86076",
+  "DOI": "10.7554/eLife.86076",
+  "lab": {
+   "role": "background",
+   "verified": {
+    "title": true,
+    "authors": true,
+    "year": true,
+    "doi": true,
+    "pages": true
+   },
+   "checkedBy": "웹 검색 2027-01-01",
+   "html": "Mano 외 (2023). Long-timescale anti-directional rotation in Drosophila optomotor behavior. <i>eLife</i> 12, e86076. <a href=\"https://doi.org/10.7554/eLife.86076\">doi:10.7554/eLife.86076</a>"
+  }
+ },
+ {
+  "id": "cheong2023transforming",
+  "type": "article",
+  "title": "Transforming descending input into motor output: An analysis of the Drosophila Male Adult Nerve Cord connectome",
+  "author": [
+   {
+    "family": "Cheong",
+    "given": "Han S. J."
+   },
+   {
+    "literal": "et al."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "bioRxiv",
+  "DOI": "10.1101/2023.06.07.543976",
+  "note": "사전 공개판의 수치. 정식판은 eLife 96084",
+  "lab": {
+   "role": "data",
+   "verified": {
+    "title": true,
+    "authors": true,
+    "year": true,
+    "doi": true,
+    "pages": false
+   },
+   "checkedBy": "웹 검색 2027-01-01",
+   "html": "Cheong 외 (2023). Transforming descending input into motor output: An analysis of the Drosophila Male Adult Nerve Cord connectome. <i>bioRxiv</i>. <a href=\"https://doi.org/10.1101/2023.06.07.543976\">doi:10.1101/2023.06.07.543976</a> (사전 공개판의 수치. 정식판은 <a href=\"https://elifesciences.org/articles/96084\">eLife 96084</a>)"
+  }
+ },
+ {
+  "id": "aimon2019fast",
+  "type": "article-journal",
+  "title": "Fast near-whole–brain imaging in adult Drosophila during responses to stimuli and behavior",
+  "author": [
+   {
+    "family": "Aimon",
+    "given": "Sophie"
+   },
+   {
+    "literal": "et al."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "PLoS Biology",
+  "DOI": "10.1371/journal.pbio.2006732",
+  "lab": {
+   "role": "data",
+   "verified": {
+    "title": true,
+    "authors": true,
+    "year": true,
+    "doi": true,
+    "pages": false
+   },
+   "checkedBy": "웹 검색 2027-01-01",
+   "html": "Aimon 외 (2019). Fast near-whole–brain imaging in adult Drosophila during responses to stimuli and behavior. <i>PLoS Biology</i>. <a href=\"https://doi.org/10.1371/journal.pbio.2006732\">doi:10.1371/journal.pbio.2006732</a>"
+  }
+ },
+ {
+  "id": "aimon2023global",
+  "type": "article-journal",
+  "title": "Global change in brain state during spontaneous and forced walk in Drosophila is composed of combined activity patterns of different neuron classes",
+  "author": [
+   {
+    "family": "Aimon",
+    "given": "Sophie"
+   },
+   {
+    "literal": "et al."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "eLife",
+  "volume": "12",
+  "page": "e85202",
+  "DOI": "10.7554/eLife.85202",
+  "lab": {
+   "role": "data",
+   "verified": {
+    "title": true,
+    "authors": true,
+    "year": true,
+    "doi": true,
+    "pages": true
+   },
+   "checkedBy": "웹 검색 2027-01-01",
+   "html": "Aimon 외 (2023). Global change in brain state during spontaneous and forced walk in Drosophila is composed of combined activity patterns of different neuron classes. <i>eLife</i> 12, e85202. <a href=\"https://doi.org/10.7554/eLife.85202\">doi:10.7554/eLife.85202</a>"
+  }
+ },
+ {
+  "id": "wangchen2024neuromechfly",
+  "type": "article-journal",
+  "title": "NeuroMechFly v2: simulating embodied sensorimotor control in adult Drosophila",
+  "author": [
+   {
+    "family": "Wang-Chen",
+    "given": "Sibo"
+   },
+   {
+    "literal": "et al."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "Nature Methods",
+  "volume": "21",
+  "page": "2353–2362",
+  "DOI": "10.1038/s41592-024-02497-y",
+  "lab": {
+   "role": "background",
+   "verified": {
+    "title": true,
+    "authors": true,
+    "year": true,
+    "doi": true,
+    "pages": true
+   },
+   "checkedBy": "웹 검색 2027-01-01",
+   "html": "Wang-Chen 외 (2024). NeuroMechFly v2: simulating embodied sensorimotor control in adult Drosophila. <i>Nature Methods</i> 21, 2353–2362. <a href=\"https://doi.org/10.1038/s41592-024-02497-y\">doi:10.1038/s41592-024-02497-y</a>"
+  }
+ },
+ {
+  "id": "saha2026biological",
+  "type": "motion_picture",
+  "title": "Biological neuron vs AI neuron: Part 2",
+  "author": [
+   {
+    "literal": "Dr. Rahul Saha"
+   }
+  ],
+  "container-title": "Facebook 영상",
+  "note": "게시일 미확인",
+  "lab": {
+   "role": "background",
+   "verified": {
+    "title": true,
+    "authors": true,
+    "year": false,
+    "doi": false,
+    "pages": false
+   },
+   "checkedBy": "웹 검색 2027-01-01",
+   "html": "Dr. Rahul Saha 표기 영상, “Biological neuron vs AI neuron: Part 2” (Facebook, 13초). ① 단계의 손계산 숫자를 이 영상의 화면에서 가져와 다시 계산했다."
+  }
+ }
+]

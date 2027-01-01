@@ -1,0 +1,1983 @@
+{
+ "version": "1.0",
+ "page": "04_real_vs_model",
+ "nodes": [
+  {
+   "id": "lab:concept/connectome",
+   "type": "Concept",
+   "label": {
+    "ko": "연결 지도(커넥톰)",
+    "en": "Connectome"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#why",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "뇌의 모든 신경세포와 그 사이 연결을 그린 지도. 커넥톰이라고 부른다. 구조는 보여 주지만 신호의 세기는 적혀 있지 않다."
+   }
+  },
+  {
+   "id": "lab:concept/weight",
+   "type": "Concept",
+   "label": {
+    "ko": "가중치",
+    "en": "Weight"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "입력 하나를 얼마나 중요하게 볼지 정하는 숫자. 0에 가까우면 거의 무시하고, 음수면 반대로 끌어내린다."
+   }
+  },
+  {
+   "id": "lab:concept/bias",
+   "type": "Concept",
+   "label": {
+    "ko": "편향",
+    "en": "Bias"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "입력과 상관없이 늘 더하는 숫자. 반응이 쉽게 나올지 어렵게 나올지를 조절한다."
+   }
+  },
+  {
+   "id": "lab:concept/weighted-sum",
+   "type": "Concept",
+   "label": {
+    "ko": "가중합",
+    "en": "Weighted sum"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "입력마다 가중치를 곱한 뒤 모두 더한 값."
+   }
+  },
+  {
+   "id": "lab:concept/sigmoid",
+   "type": "Concept",
+   "label": {
+    "ko": "시그모이드",
+    "en": "Sigmoid"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "어떤 수든 0과 1 사이로 눌러 담는 곡선."
+   }
+  },
+  {
+   "id": "lab:concept/spike",
+   "type": "Concept",
+   "label": {
+    "ko": "스파이크",
+    "en": "Spike"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "전압이 문턱에 닿을 때 뉴런이 쏘는 짧은 전기 신호."
+   }
+  },
+  {
+   "id": "lab:method/perceptron",
+   "type": "Method",
+   "label": {
+    "ko": "교과서 뉴런",
+    "en": "Textbook artificial neuron"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "입력마다 중요도를 곱해 더하고 0과 1 사이로 바꾸는 계산."
+   }
+  },
+  {
+   "id": "lab:method/leaky-integrate-and-fire",
+   "type": "Method",
+   "label": {
+    "ko": "누설 적분 발화 모형",
+    "en": "Leaky integrate-and-fire model"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "들어온 신호를 쌓아 올리되, 가만히 두면 조금씩 새어 나가는 방식. 생물 뉴런을 단순하게 나타낼 때 널리 쓴다."
+   }
+  },
+  {
+   "id": "lab:concept/network-scale",
+   "type": "Concept",
+   "label": {
+    "ko": "신경망의 규모",
+    "en": "Network scale"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv2",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "뉴런과 연결의 수로 본 크기."
+   }
+  },
+  {
+   "id": "lab:method/delayed-comparison",
+   "type": "Method",
+   "label": {
+    "ko": "조금 전과 지금을 비교하기",
+    "en": "Delayed comparison motion detection"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "이웃한 두 눈의 신호 중 하나를 잠깐 붙들어 두었다가 비교해 방향을 알아내는 방법."
+   }
+  },
+  {
+   "id": "lab:bio/t4-t5-neurons",
+   "type": "BioAnalogue",
+   "label": {
+    "ko": "T4·T5 세포",
+    "en": "T4 and T5 neurons"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv3",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "초파리 시각 회로에서 움직임의 방향에 반응하는 세포. T4는 밝아지는 가장자리, T5는 어두워지는 가장자리의 움직임을 맡는다."
+   }
+  },
+  {
+   "id": "lab:bio/optomotor-response",
+   "type": "BioAnalogue",
+   "label": {
+    "ko": "무늬를 따라 도는 반응",
+    "en": "Optomotor response"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "둘레의 무늬가 돌면 그 방향으로 몸을 돌리는 행동."
+   }
+  },
+  {
+   "id": "lab:task/visual-motion-estimation",
+   "type": "Task",
+   "label": {
+    "ko": "영상에서 움직임 읽기",
+    "en": "Visual motion (optic flow) estimation"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "이어지는 화면에서 무엇이 어느 쪽으로 움직이는지 알아내는 과제."
+   }
+  },
+  {
+   "id": "lab:method/connectome-constrained-network",
+   "type": "Method",
+   "label": {
+    "ko": "배선도에 학습을 더한 모델",
+    "en": "Connectome-constrained network"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv4",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "연결은 동물에서 재어 고정하고, 지도에 없는 값만 학습으로 정하는 신경망."
+   }
+  },
+  {
+   "id": "lab:method/fully-learned-network",
+   "type": "Method",
+   "label": {
+    "ko": "전부 배우는 모델",
+    "en": "Fully learned network"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "모든 연결의 세기를 학습으로 정하는 신경망."
+   }
+  },
+  {
+   "id": "lab:method/wiring-only-model",
+   "type": "Method",
+   "label": {
+    "ko": "배선도만 쓴 모델",
+    "en": "Wiring-only brain model"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "연결과 시냅스 수를 지도에서 가져오고 학습하지 않는 뇌 모형."
+   }
+  },
+  {
+   "id": "lab:concept/free-parameter",
+   "type": "Concept",
+   "label": {
+    "ko": "학습으로 정하는 값",
+    "en": "Free parameter"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "재거나 정해 두지 않고 학습으로 찾는 숫자."
+   }
+  },
+  {
+   "id": "lab:concept/unitary-synapse-strength",
+   "type": "Concept",
+   "label": {
+    "ko": "시냅스 하나의 힘",
+    "en": "Unitary synapse strength"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv4",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "시냅스 하나가 전하는 세기. 시냅스 수와 곱하면 연결의 세기가 된다."
+   }
+  },
+  {
+   "id": "lab:metric/internal-similarity",
+   "type": "Metric",
+   "label": {
+    "ko": "속의 닮음",
+    "en": "Internal activity similarity"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "숨은 뉴런의 오르내림이 진짜 회로와 얼마나 나란한지 잰 값."
+   }
+  },
+  {
+   "id": "lab:bio/descending-neurons",
+   "type": "BioAnalogue",
+   "label": {
+    "ko": "내려가는 세포",
+    "en": "Descending neurons"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "뇌에서 몸통의 신경 다발로 신호를 내려보내는 세포."
+   }
+  },
+  {
+   "id": "lab:bio/ascending-neurons",
+   "type": "BioAnalogue",
+   "label": {
+    "ko": "올라가는 세포",
+    "en": "Ascending neurons"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "몸의 상태를 뇌로 올려 보내는 세포."
+   }
+  },
+  {
+   "id": "lab:concept/feedback-connection",
+   "type": "Concept",
+   "label": {
+    "ko": "되돌아오는 연결",
+    "en": "Feedback connection"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "출력 쪽의 신호가 다시 입력 쪽으로 돌아가는 연결."
+   }
+  },
+  {
+   "id": "lab:concept/behavioral-state",
+   "type": "Concept",
+   "label": {
+    "ko": "지금 하고 있는 행동의 영향",
+    "en": "Behavioral state"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "걷는지 쉬는지에 따라 같은 자극에도 뇌 활동이 달라지는 일."
+   }
+  },
+  {
+   "id": "lab:term/neuromodulator",
+   "type": "Term",
+   "label": {
+    "ko": "신경조절물질",
+    "en": "Neuromodulator"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv4",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "세로토닌이나 도파민처럼 넓은 범위의 세포가 반응하는 정도를 한꺼번에 바꾸는 물질."
+   }
+  },
+  {
+   "id": "lab:limitation/no-memory",
+   "type": "Limitation",
+   "label": {
+    "ko": "지금 입력만 보고 남기지 않는다",
+    "en": "No memory of previous input"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "지금 입력만 보고 남기지 않는다."
+   }
+  },
+  {
+   "id": "lab:limitation/structure-only",
+   "type": "Limitation",
+   "label": {
+    "ko": "지도에는 세기와 빠르기가 없다",
+    "en": "Wiring lacks strengths and dynamics"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "지도에는 세기와 빠르기가 없다."
+   }
+  },
+  {
+   "id": "lab:limitation/many-solutions",
+   "type": "Limitation",
+   "label": {
+    "ko": "답은 맞혀도 속이 다를 수 있다",
+    "en": "Many solutions fit the same task"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "답은 맞혀도 속이 다를 수 있다."
+   }
+  },
+  {
+   "id": "lab:limitation/no-body",
+   "type": "Limitation",
+   "label": {
+    "ko": "모델에는 몸이 없다",
+    "en": "The model has no body"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "모델에는 몸이 없다."
+   }
+  },
+  {
+   "id": "lab:analogy/valves-on-a-blueprint",
+   "type": "Analogy",
+   "label": {
+    "ko": "도면을 들고 밸브만 맞추기",
+    "en": "Tuning valves with a blueprint"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv4",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "배선은 도면에서 가져오고 모르는 값만 맞추는 일에 빗댄 것."
+   }
+  },
+  {
+   "id": "lab:work/dorkenwald2024neuronal",
+   "type": "Work",
+   "label": {
+    "ko": "Dorkenwald 외 (2024)",
+    "en": "Neuronal wiring diagram of an adult brain"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#export",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": []
+  },
+  {
+   "id": "lab:work/cambridge2024map",
+   "type": "Work",
+   "label": {
+    "ko": "University of Cambridge (2024)",
+    "en": "First map of every neuron in an adult fly brain complete"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#export",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": []
+  },
+  {
+   "id": "lab:work/lappalainen2024connectome",
+   "type": "Work",
+   "label": {
+    "ko": "Lappalainen 외 (2024)",
+    "en": "Connectome-constrained networks predict neural activity across the fly visual system"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#export",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": []
+  },
+  {
+   "id": "lab:work/lappalainen2023preprint",
+   "type": "Work",
+   "label": {
+    "ko": "Lappalainen 외 (2023)",
+    "en": "Connectome-constrained deep mechanistic networks predict neural responses across the fly visual system at single-neuron resolution"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#export",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": []
+  },
+  {
+   "id": "lab:work/shiu2024drosophila",
+   "type": "Work",
+   "label": {
+    "ko": "Shiu 외 (2024)",
+    "en": "A Drosophila computational brain model reveals sensorimotor processing"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#export",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": []
+  },
+  {
+   "id": "lab:work/bahl2015role",
+   "type": "Work",
+   "label": {
+    "ko": "Bahl (연도 미확인)",
+    "en": "The role of direction-selective visual interneurons T4 and T5 in Drosophila orientation behavior"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#export",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": []
+  },
+  {
+   "id": "lab:work/mano2023long",
+   "type": "Work",
+   "label": {
+    "ko": "Mano 외 (2023)",
+    "en": "Long-timescale anti-directional rotation in Drosophila optomotor behavior"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#export",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": []
+  },
+  {
+   "id": "lab:work/cheong2023transforming",
+   "type": "Work",
+   "label": {
+    "ko": "Cheong 외 (2023)",
+    "en": "Transforming descending input into motor output: An analysis of the Drosophila Male Adult Nerve Cord connectome"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#export",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": []
+  },
+  {
+   "id": "lab:work/aimon2019fast",
+   "type": "Work",
+   "label": {
+    "ko": "Aimon 외 (2019)",
+    "en": "Fast near-whole–brain imaging in adult Drosophila during responses to stimuli and behavior"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#export",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": []
+  },
+  {
+   "id": "lab:work/aimon2023global",
+   "type": "Work",
+   "label": {
+    "ko": "Aimon 외 (2023)",
+    "en": "Global change in brain state during spontaneous and forced walk in Drosophila is composed of combined activity patterns of different neuron classes"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#export",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": []
+  },
+  {
+   "id": "lab:work/wangchen2024neuromechfly",
+   "type": "Work",
+   "label": {
+    "ko": "Wang-Chen 외 (2024)",
+    "en": "NeuroMechFly v2: simulating embodied sensorimotor control in adult Drosophila"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#export",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": []
+  },
+  {
+   "id": "lab:work/saha2026biological",
+   "type": "Work",
+   "label": {
+    "ko": "Dr. Rahul Saha 표기 영상, “Biological neuron vs AI neuron: Part 2” (연도 미확인)",
+    "en": "Biological neuron vs AI neuron: Part 2"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#export",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": []
+  },
+  {
+   "id": "lab:claim/fly-brain-139255",
+   "type": "Claim",
+   "label": {
+    "ko": "초파리 어른의 뇌에서 신경세포 139,255개와 시냅스 약 5,450만 개를 찾았다",
+    "en": "139,255 neurons and about 54.5 million synapses in an adult fly brain"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv2",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": [
+    {
+     "ref": "dorkenwald2024neuronal",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/larva-worm-counts",
+   "type": "Claim",
+   "label": {
+    "ko": "초파리 애벌레의 뇌는 3,016개, 선충은 302개의 뉴런을 가진다",
+    "en": "Larva 3,016 and nematode 302 neurons"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv2",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": [
+    {
+     "ref": "cambridge2024map",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/dmn-26-studies",
+   "type": "Claim",
+   "label": {
+    "ko": "모델의 예측이 기존 연구 26편의 측정과 맞았다",
+    "en": "Model predictions agreed with 26 studies"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv3",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": [
+    {
+     "ref": "lappalainen2024connectome",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/dmn-734-parameters",
+   "type": "Claim",
+   "label": {
+    "ko": "모델이 학습한 값은 734개다 (604 + 65 + 65)",
+    "en": "The model has 734 free parameters"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv4",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": [
+    {
+     "ref": "lappalainen2023preprint",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/t4-t5-silencing",
+   "type": "Claim",
+   "label": {
+    "ko": "T4·T5를 함께 멈추면 무늬를 따라 도는 반응이 사라진다",
+    "en": "Silencing T4 and T5 abolishes the optomotor response"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv3",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": [
+    {
+     "ref": "bahl2015role",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/anti-directional-turning",
+   "type": "Claim",
+   "label": {
+    "ko": "조건에 따라 초파리는 무늬와 반대쪽으로 돌기도 한다",
+    "en": "Flies can turn against the stimulus under some conditions"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv3",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": [
+    {
+     "ref": "mano2023long",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/direct-dn-input-7",
+   "type": "Claim",
+   "label": {
+    "ko": "근육 세포 무리가 뇌에서 곧바로 받는 몫은 평균 7%다",
+    "en": "Motor neuron groups get a mean 7% of input directly from descending neurons"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv5",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": [
+    {
+     "ref": "cheong2023transforming",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/walking-global-activity",
+   "type": "Claim",
+   "label": {
+    "ko": "걸을 때 뇌 전체의 활동이 오르고 손질할 때는 오르지 않았다",
+    "en": "Brain-wide activity rises with walking but not grooming"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv5",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": [
+    {
+     "ref": "aimon2019fast",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/walk-independent-of-input",
+   "type": "Claim",
+   "label": {
+    "ko": "걷기와 얽힌 활동은 눈과 코의 자극과 상관없이 나타났다",
+    "en": "Walk-related activity is independent of visual or olfactory input"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv5",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": [],
+   "source": [
+    {
+     "ref": "aimon2023global",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:question/how-far-alike",
+   "type": "Question",
+   "label": {
+    "ko": "실제 초파리와 모델은 어디까지 같은가",
+    "en": "How far do the real fly and the model agree?"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#top",
+   "level": 1,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:question/what-does-a-body-add",
+   "type": "Question",
+   "label": {
+    "ko": "몸을 더하면 모델의 뇌도 걸을 때 바뀔까",
+    "en": "What does adding a body change?"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#sum",
+   "level": 1,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:simulation/two-pulses",
+   "type": "Simulation",
+   "label": {
+    "ko": "신호 두 번의 간격 실험",
+    "en": "Two-pulse interval"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:simulation/weighted-sum-board",
+   "type": "Simulation",
+   "label": {
+    "ko": "가중합 계산판",
+    "en": "Weighted sum board"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:simulation/scale-bars",
+   "type": "Simulation",
+   "label": {
+    "ko": "뉴런 수 막대",
+    "en": "Neuron count bars"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv2",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:simulation/striped-drum",
+   "type": "Simulation",
+   "label": {
+    "ko": "줄무늬 통 속의 초파리",
+    "en": "Fly in a striped drum"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv3",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:simulation/toy-wiring-training",
+   "type": "Simulation",
+   "label": {
+    "ko": "배선을 아는 학습과 모르는 학습",
+    "en": "Training with and without known wiring"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv4",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:simulation/signal-route",
+   "type": "Simulation",
+   "label": {
+    "ko": "신호의 길 100몫",
+    "en": "Signal route, 100 shares"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv5",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:simulation/walking-brain",
+   "type": "Simulation",
+   "label": {
+    "ko": "걷는 뇌와 모델",
+    "en": "Walking brain vs model"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv5",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/fly4-lv1-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "확인 퀴즈 1-1",
+    "en": "Quiz 1-1"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/fly4-lv1-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "확인 퀴즈 1-2",
+    "en": "Quiz 1-2"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/fly4-lv2-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "확인 퀴즈 2-1",
+    "en": "Quiz 2-1"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv2",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/fly4-lv2-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "확인 퀴즈 2-2",
+    "en": "Quiz 2-2"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv2",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/fly4-lv3-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "확인 퀴즈 3-1",
+    "en": "Quiz 3-1"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv3",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/fly4-lv3-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "확인 퀴즈 3-2",
+    "en": "Quiz 3-2"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv3",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/fly4-lv4-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "확인 퀴즈 4-1",
+    "en": "Quiz 4-1"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv4",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/fly4-lv4-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "확인 퀴즈 4-2",
+    "en": "Quiz 4-2"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv4",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/fly4-lv5-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "확인 퀴즈 5-1",
+    "en": "Quiz 5-1"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv5",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/fly4-lv5-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "확인 퀴즈 5-2",
+    "en": "Quiz 5-2"
+   },
+   "page": "04_real_vs_model",
+   "anchor": "#lv5",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "neuro",
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:claim/fly-brain-139255",
+   "p": "lab:supports",
+   "o": "lab:concept/connectome",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/fly-brain-139255",
+   "p": "lab:assertedIn",
+   "o": "lab:work/dorkenwald2024neuronal",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/larva-worm-counts",
+   "p": "lab:supports",
+   "o": "lab:concept/network-scale",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/larva-worm-counts",
+   "p": "lab:assertedIn",
+   "o": "lab:work/cambridge2024map",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/dmn-26-studies",
+   "p": "lab:supports",
+   "o": "lab:method/connectome-constrained-network",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/dmn-26-studies",
+   "p": "lab:assertedIn",
+   "o": "lab:work/lappalainen2024connectome",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/dmn-734-parameters",
+   "p": "lab:supports",
+   "o": "lab:concept/free-parameter",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/dmn-734-parameters",
+   "p": "lab:assertedIn",
+   "o": "lab:work/lappalainen2023preprint",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/t4-t5-silencing",
+   "p": "lab:supports",
+   "o": "lab:bio/t4-t5-neurons",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/t4-t5-silencing",
+   "p": "lab:assertedIn",
+   "o": "lab:work/bahl2015role",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/anti-directional-turning",
+   "p": "lab:supports",
+   "o": "lab:bio/optomotor-response",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/anti-directional-turning",
+   "p": "lab:assertedIn",
+   "o": "lab:work/mano2023long",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/direct-dn-input-7",
+   "p": "lab:supports",
+   "o": "lab:bio/descending-neurons",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/direct-dn-input-7",
+   "p": "lab:assertedIn",
+   "o": "lab:work/cheong2023transforming",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/walking-global-activity",
+   "p": "lab:supports",
+   "o": "lab:concept/behavioral-state",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/walking-global-activity",
+   "p": "lab:assertedIn",
+   "o": "lab:work/aimon2019fast",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/walk-independent-of-input",
+   "p": "lab:supports",
+   "o": "lab:concept/behavioral-state",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/walk-independent-of-input",
+   "p": "lab:assertedIn",
+   "o": "lab:work/aimon2023global",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/leaky-integrate-and-fire",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/two-pulses",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/weighted-sum",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/weighted-sum-board",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/network-scale",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/scale-bars",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/delayed-comparison",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/striped-drum",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/connectome-constrained-network",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/toy-wiring-training",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:bio/descending-neurons",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/signal-route",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/behavioral-state",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/walking-brain",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/weight",
+   "p": "lab:partOf",
+   "o": "lab:method/perceptron",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/bias",
+   "p": "lab:partOf",
+   "o": "lab:method/perceptron",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/weighted-sum",
+   "p": "lab:partOf",
+   "o": "lab:method/perceptron",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/sigmoid",
+   "p": "lab:partOf",
+   "o": "lab:method/perceptron",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/spike",
+   "p": "lab:partOf",
+   "o": "lab:method/leaky-integrate-and-fire",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/perceptron",
+   "p": "lab:contrastsWith",
+   "o": "lab:method/leaky-integrate-and-fire",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/leaky-integrate-and-fire",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/network-scale",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/network-scale",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/delayed-comparison",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/delayed-comparison",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/connectome-constrained-network",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/connectome-constrained-network",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/behavioral-state",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/weighted-sum",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/sigmoid",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/perceptron",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/no-memory",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/no-memory",
+   "p": "lab:addressedBy",
+   "o": "lab:method/delayed-comparison",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/connectome",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/structure-only",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/structure-only",
+   "p": "lab:addressedBy",
+   "o": "lab:method/connectome-constrained-network",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/fully-learned-network",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/many-solutions",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/many-solutions",
+   "p": "lab:addressedBy",
+   "o": "lab:method/connectome-constrained-network",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/connectome-constrained-network",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/no-body",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/no-body",
+   "p": "lab:raises",
+   "o": "lab:question/what-does-a-body-add",
+   "anchor": "#sum",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:bio/t4-t5-neurons",
+   "p": "lab:bioAnalogueOf",
+   "o": "lab:method/delayed-comparison",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:bio/t4-t5-neurons",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:bio/optomotor-response",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/connectome-constrained-network",
+   "p": "lab:solves",
+   "o": "lab:task/visual-motion-estimation",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/connectome-constrained-network",
+   "p": "lab:contrastsWith",
+   "o": "lab:method/fully-learned-network",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/fully-learned-network",
+   "p": "lab:evaluatedBy",
+   "o": "lab:metric/internal-similarity",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/connectome-constrained-network",
+   "p": "lab:evaluatedBy",
+   "o": "lab:metric/internal-similarity",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/wiring-only-model",
+   "p": "lab:contrastsWith",
+   "o": "lab:method/connectome-constrained-network",
+   "anchor": "#map",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/wiring-only-model",
+   "p": "lab:assertedIn",
+   "o": "lab:work/shiu2024drosophila",
+   "anchor": "#map",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/connectome",
+   "p": "lab:partOf",
+   "o": "lab:method/connectome-constrained-network",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/unitary-synapse-strength",
+   "p": "lab:broader",
+   "o": "lab:concept/free-parameter",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/free-parameter",
+   "p": "lab:partOf",
+   "o": "lab:method/connectome-constrained-network",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:analogy/valves-on-a-blueprint",
+   "p": "lab:analogyOf",
+   "o": "lab:method/connectome-constrained-network",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:term/neuromodulator",
+   "p": "lab:relatedTo",
+   "o": "lab:method/connectome-constrained-network",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:bio/ascending-neurons",
+   "p": "lab:bioAnalogueOf",
+   "o": "lab:concept/feedback-connection",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:bio/descending-neurons",
+   "p": "lab:contrastsWith",
+   "o": "lab:bio/ascending-neurons",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/feedback-connection",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/behavioral-state",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/network-scale",
+   "p": "lab:raises",
+   "o": "lab:question/how-far-alike",
+   "anchor": "#top",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/no-body",
+   "p": "lab:addressedBy",
+   "o": "lab:work/wangchen2024neuromechfly",
+   "anchor": "#sum",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/weighted-sum",
+   "p": "lab:assertedIn",
+   "o": "lab:work/saha2026biological",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/fly4-lv1-1",
+   "p": "lab:assesses",
+   "o": "lab:method/leaky-integrate-and-fire",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/fly4-lv1-2",
+   "p": "lab:assesses",
+   "o": "lab:concept/weighted-sum",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/fly4-lv2-1",
+   "p": "lab:assesses",
+   "o": "lab:limitation/structure-only",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/fly4-lv2-2",
+   "p": "lab:assesses",
+   "o": "lab:concept/network-scale",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/fly4-lv3-1",
+   "p": "lab:assesses",
+   "o": "lab:method/delayed-comparison",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/fly4-lv3-2",
+   "p": "lab:assesses",
+   "o": "lab:claim/dmn-26-studies",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/fly4-lv4-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/free-parameter",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/fly4-lv4-2",
+   "p": "lab:assesses",
+   "o": "lab:method/fully-learned-network",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/fly4-lv5-1",
+   "p": "lab:assesses",
+   "o": "lab:claim/direct-dn-input-7",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/fly4-lv5-2",
+   "p": "lab:assesses",
+   "o": "lab:concept/behavioral-state",
+   "anchor": "#lv5",
+   "confidence": "high"
+  }
+ ]
+}

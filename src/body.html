@@ -1,0 +1,157 @@
+<div id="prog"></div>
+<nav class="top" aria-label="목차"><div class="wrap"><a href="#top">초파리 특별편 4</a><a href="#first">3줄 요약</a><a href="#why">왜</a><a href="#map">큰 그림</a><a href="#lv1">① 뉴런 하나</a><a href="#lv2">② 숫자</a><a href="#lv3">③ 보고 돌기</a><a href="#lv4">④ 재기·배우기</a><a href="#lv5">⑤ 걷는 뇌</a><a href="#duel">대결</a><a href="#sum">정리</a><a href="#kg">지식 색인</a><a href="#export">꾸러미</a></div></nav>
+<div class="cover" id="cover" data-img="cover_04">{{COVER}}<span class="cover-chip">딥러닝 A to Z · 초파리 특별편 4</span></div>
+<header class="hero" id="top"><div class="wrap">
+<div class="eyebrow">딥러닝 A to Z · 초파리 특별편 4</div>
+<h1>실제 초파리와 우리가 그린 뉴런</h1>
+<p class="q">초파리가 몸을 돌릴 때 뇌에서 벌어지는 일과, 우리가 만든 신경망 모델이 하는 일은 어디까지 같을까?</p>
+<p class="lead">초파리 뇌의 연결 지도가 공개되면서, 실제 회로와 컴퓨터 모델에게 같은 일을 시켜 놓고 나란히 볼 수 있게 되었다. 뉴런 하나에서 시작해 움직임을 보는 회로, 걷는 몸까지 따라가며 무엇이 같고 무엇이 다른지 네 가지로 정리한다.</p>
+<p class="by">글 · 안상선 (<a href="https://www.ahnboat.xyz">www.ahnboat.xyz</a>) · (주)M-Robo 대표</p>
+<div class="kpis">
+<div class="kpi r"><b>139,255개</b><span>암컷 초파리 한 마리의 뇌에서 찾은 신경세포 {{1}}</span></div>
+<div class="kpi m"><b>45,669개</b><span>초파리 눈 쪽 회로를 옮긴 모델의 뉴런 {{4}}</span></div>
+<div class="kpi g"><b>734개</b><span>그 모델이 학습으로 정한 값 {{3}}</span></div>
+<div class="kpi a"><b>26편</b><span>모델의 예측과 견주어 본 기존 실험 연구 {{3}}</span></div></div>
+{{say:doc:front:어서 오세요. 오늘은 초파리 연구원이 직접 재료가 되어 주었어요. 수식은 나올 때마다 말로 먼저 풀어 드릴게요.}}
+{{say:fly:point:내 뇌 지도가 전부 공개됐어. 기분이 이상한데… 맞게 베꼈는지는 내가 봐야겠어.}}
+{{say:robo:coin:난 뉴런 몇 개로도 숫자를 맞추는데? 14만 개까지 필요해?}}
+{{say:asst:smile:그럼 둘에게 같은 일을 시켜 보면 되겠네요. 숫자는 제가 적을게요.}}
+</div></header>
+
+<section id="first"><div class="wrap"><h2>처음 오신 분께 — 이 페이지를 3줄로</h2>
+<div class="three"><div class="box"><h3>무엇을</h3><p>실제 초파리의 신경 회로와 컴퓨터 속 신경망 모델에게 같은 일을 시키고 비교한다.</p></div><div class="box"><h3>왜 중요한가</h3><p>“AI는 뇌를 흉내 냈다”는 말이 어디까지 맞고 어디부터 틀린지 스스로 가릴 수 있다.</p></div><div class="box"><h3>업무에서는</h3><p>정답을 맞힌 모델이라도 속까지 맞는지는 따로 물어야 한다는 것을 숫자로 확인한다.</p></div></div>
+<p>코드와 수식을 몰라도 된다. 점선 밑줄이 있는 말을 누르면 뜻이 나온다.</p>
+<details class="code"><summary>이 페이지에 나오는 줄임말 풀이</summary><div><ul><li><b>AI</b>: 인공지능. 사람이 하던 판단을 컴퓨터가 하게 만든 것.</li><li><b>mV</b>: 밀리볼트. 전압의 단위로 1볼트의 1,000분의 1.</li><li><b>ms</b>: 밀리초. 1초의 1,000분의 1.</li><li><b>T4·T5</b>: 초파리 시각 회로에서 움직임의 방향에 반응하는 두 세포 종류의 이름.</li><li><b>MANC</b>: 수컷 초파리의 몸통 신경 다발(사람의 척수에 해당)을 그린 연결 지도.</li></ul></div></details>
+<h3 style="margin-top:34px">함께하는 연구실 식구</h3>
+<div class="cast"><div class="c">{{img:doc:board:96}}<div><b>박사</b><span>원리를 말로 먼저 풀고, 마지막 판정을 한다</span></div></div><div class="c">{{img:asst:report:96}}<div><b>조수 하루</b><span>수식을 대신 물어보고 숫자를 발표한다</span></div></div><div class="c">{{img:fly:magnify:96}}<div><b>초파리 연구원</b><span>오늘의 주인공. 그럴듯한 말을 의심한다</span></div></div><div class="c">{{img:robo:chart:96}}<div><b>주판봇</b><span>인공 뉴런 대표. 높은 점수를 믿는다</span></div></div><div class="c">{{img:sia:explain:96}}<div><b>인턴 시아</b><span>순서를 정리해 준다</span></div></div><div class="c">{{img:moa:think:96}}<div><b>인턴 모아</b><span>처음 듣는 사람의 눈으로 묻는다</span></div></div></div>
+</div></section>
+
+<section id="why"><div class="wrap"><h2>왜 하필 초파리인가</h2>
+<div class="three"><div class="box"><h3>1. 지도가 있다</h3><p>초파리는 걷고 볼 수 있는 동물 가운데 처음으로 뇌 전체의 [[연결 지도]]가 그려졌다. {{2}}</p></div><div class="box"><h3>2. 행동이 있다</h3><p>주변 무늬가 돌면 따라 돈다. 눈에 보이는 이 행동을 세포 수준까지 따라가 볼 수 있다.</p></div><div class="box"><h3>3. 견줄 기록이 있다</h3><p>살아 있는 초파리의 세포 활동을 잰 실험이 쌓여 있다. 모델의 예측을 실물과 맞대어 볼 수 있다.</p></div></div>
+</div></section>
+
+<section id="map"><div class="wrap"><h2>큰 그림 — 비교할 네 가지</h2>
+<p>“뇌와 AI는 비슷한가?”라고 물으면 답이 끝없이 갈린다. 그래서 질문을 네 가지로 나눈다. 각 단계가 끝나면 아래 판이 하나씩 켜진다.</p>
+<div class="axes"><div><b>시간</b>신호가 쌓이고 사라지는가</div><div><b>값을 정하는 법</b>재는가, 배우는가</div><div><b>연결</b>한 방향인가, 되돌아오는가</div><div><b>몸</b>움직이면 달라지는가</div></div>
+<h3>‘우리가 만든 모델’도 한 가지가 아니다</h3>
+<div class="tw"><table class="tb"><tr><th>모델</th><th>누가 누구와 이어지나</th><th>연결의 세기</th><th>시간</th><th>어디서 보나</th></tr><tr><td><b>교과서 뉴런</b></td><td>사람이 정한다</td><td>학습으로 정한다</td><td>없다</td><td>① 단계, 특별편 1</td></tr><tr><td><b>배선도만 쓴 모델</b></td><td>초파리에서 잰다</td><td>시냅스 수로 정하고 학습하지 않는다</td><td>있다</td><td><a href="https://adminmrobo.github.io/AI_Model_Review_Fruit_fly_special/3_fruitfly_minecraft_connectome.html">특별편 3</a></td></tr><tr><td><b>배선도에 학습을 더한 모델</b></td><td>초파리에서 잰다</td><td>시냅스 수는 재고, 시냅스 하나의 힘은 배운다</td><td>있다</td><td>③·④ 단계, 이번 편의 중심</td></tr></table></div>
+{{say:sia:explain:순서대로 말씀드릴게요. 뉴런 하나, 숫자의 크기, 보고 도는 회로, 값을 정하는 법, 걷는 뇌. 앞 단계에서 모자란 것이 다음 단계의 이유가 돼요.}}
+</div></section>
+
+<section class="level" id="lv1"><div class="wrap">
+<div class="lvh"><div class="hex">1</div><h2>뉴런 하나를 나란히 놓기</h2></div>
+<div class="tags"><span class="tag nn">방법: 더하고 눌러 담기</span><span class="tag fly">초파리: 쌓았다가 쏘기</span><span class="tag ax">비교: 시간</span></div>
+{{FIG:scene_04_lv1}}
+{{say:doc:board:문자 알림이 1분에 두 번 오는 것과 하루에 두 번 오는 것, 똑같이 “두 번”이지만 느낌이 다르죠? 뉴런도 그래요. 몇 번 왔는지와 언제 왔는지는 다른 이야기예요.}}
+<div class="two pair"><div class="box"><span class="tag fly">초파리에서는</span><p>신호가 들어오면 전압이 오르고, 가만히 두면 새어 나간다. −55mV에 닿으면 짧은 전기 신호를 쏘고 −70mV로 돌아가 다시 쌓는다.</p></div><div class="box"><span class="tag nn">신경망에서는</span><p>들어온 숫자마다 중요도를 곱해 모두 더한 뒤, 0과 1 사이의 숫자 하나로 바꾼다. 바로 앞에 무엇이 들어왔는지는 남지 않는다.</p></div></div>
+<div class="two"><div class="box why"><h3>왜 이 방법을 쓰나</h3><p>입력이 여러 개일 때 무엇을 얼마나 믿을지 정해야 한다. 모두 똑같이 더하면 중요한 신호와 잡음이 섞인다.</p><p>그래서 입력마다 중요도를 곱한다. 더한 값은 −3일 수도 50일 수도 있으니, 끝에서 0과 1 사이로 눌러 담아 읽기 쉽게 만든다.</p><p><b>쉽게 말하면</b> 심사위원마다 점수 비중을 달리해 더한 뒤, 합격 가능성으로 바꿔 적는 일이다.</p></div>
+<div class="box ask"><h3>수학 수식을 어려워하는 조수가 대신 물어봅니다</h3>{{say:asst:shock:입력이 네 개인데, 이걸 어떻게 숫자 하나로 만들어요?}}<p>일차함수 y = ax + b를 입력 네 개로 늘린 것이다.</p><table class="parts"><tr><td>x₁~x₄</td><td>들어온 숫자 네 개. “엑스 일”부터 “엑스 사”로 읽는다</td></tr><tr><td>w₁~w₄</td><td>각 입력의 중요도. 음수면 반대로 끌어내린다. 이름은 [[가중치]]</td></tr><tr><td>b</td><td>입력과 상관없이 늘 더하는 값. 이름은 [[편향]]</td></tr><tr><td>z</td><td>모두 더한 결과. 이름은 [[가중합]]</td></tr></table><p><b>숫자로 한 번 해 보기</b> (스크랩한 영상의 첫 장면 값)</p><div class="eq">1.25 × 1.2 = 1.500<br>0.39 × (−0.8) = −0.312<br>1.09 × 0.9 = 0.981<br>1.06 × (−0.6) = −0.636<br>모두 더하고 <i>0.15</i>를 더하면 <b>z = 1.683</b><br>0과 1 사이로 바꾸면 <b>y = 0.843</b></div>{{say:asst:spark:곱해서 더한 것뿐이네요! 마지막에 눌러 담는 곡선의 이름이 시그모이드고요.}}</div></div>
+<div class="panel"><h3>직접 해 보기 가. 입력을 바꾸면 답이 바뀐다</h3><div class="two" style="margin:10px 0"><div id="wsIn"></div><div><canvas id="cvSig" height="220" aria-label="가중합 z와 시그모이드 출력 y의 그래프"></canvas></div></div><div class="ctrl"><div class="group"><button class="bt" data-ws="0">영상 첫 장면</button><button class="bt" data-ws="1">영상 가운데 장면</button><button class="bt" data-ws="2">영상 끝 장면</button></div></div><div class="eq" id="wsEq" aria-live="polite"></div></div>
+<div class="talk">{{say:robo:calc:입력이 같으면 답도 같지. 언제 왔는지가 왜 중요해? 두 번은 두 번이야.}}{{say:fly:arms:내 뉴런은 안 그래. 아래에서 두 신호의 간격을 벌려 봐.}}</div>
+<div class="panel"><h3>직접 해 보기 나. 똑같은 신호 두 번, 간격만 바꾼다</h3><p>신호 하나는 전압을 10mV 올린다. 쏘려면 15mV가 올라야 한다. 신호 두 번은 20mV니까 충분해 보인다.</p>
+<canvas id="cvGap" height="270" aria-label="두 신호의 간격에 따른 생물 뉴런의 전압과 인공 뉴런의 출력"></canvas>
+<div class="ctrl"><div class="group"><label class="glabel" for="gap">두 신호의 간격</label><input type="range" id="gap" min="0" max="60" step="1" value="5"><span class="val" id="gapV"></span></div><div class="group"><button class="bt" data-gap="5">5ms</button><button class="bt" data-gap="14">14ms</button><button class="bt" data-gap="40">40ms</button></div></div>
+<div class="kpis" style="grid-template-columns:1fr 1fr"><div class="kpi r"><b id="gapBio"></b><span>생물 뉴런 모형이 도달한 전압과 결과</span></div><div class="kpi m"><b id="gapAI"></b><span>인공 뉴런의 출력 (두 신호의 합만 본다)</span></div></div><div class="insight" id="gapTxt" aria-live="polite"><p></p></div></div>
+<div class="explain"><h3>풀이 — 새는 만큼 잊는다</h3><ol><li>첫 신호가 오면 −70에서 −60으로 오른다.</li><li>기다리는 동안 전압이 샌다. 5ms 뒤에는 오른 10 가운데 7.8이 남고, 40ms 뒤에는 1.4만 남는다.</li><li>두 번째 10이 더해진다. 5ms 간격이면 17.8이라 문턱 15를 넘고, 40ms 간격이면 11.4라 넘지 못한다.</li></ol><p>이렇게 쌓이면서 새는 방식을 [[누설 적분]]이라고 부른다. 식으로는 <b>τ dV/dt = −(V − V<sub>r</sub>) + RI</b>로 쓴다. 왼쪽은 “전압이 바뀌는 빠르기”, 오른쪽은 “쉬는 전압으로 돌아가려는 힘 더하기 들어온 신호”라는 뜻이다. 여기서는 τ(타우, 새는 데 걸리는 시간)를 20ms로 단순하게 잡았다.</p><p><b>해석하면</b> 같은 양의 일이라도 몰려서 오면 반응하고 띄엄띄엄 오면 지나친다는 뜻이다. 고장 경보를 “한 시간에 세 번”으로 거는 것과 닮았다.</p></div>
+<div class="panel"><h3>직접 해 보기 다. 계속 흘려 넣으면 몇 번 쏘나</h3><canvas id="cvLif" height="230" aria-label="일정한 입력을 줄 때 막전압이 오르내리는 그래프"></canvas><div class="ctrl"><div class="group"><label class="glabel" for="ri">들어오는 신호의 세기</label><input type="range" id="ri" min="5" max="40" step="1" value="20"><span class="val" id="riV"></span></div><div class="group"><label class="glabel" for="tau">새는 데 걸리는 시간 τ</label><input type="range" id="tau" min="5" max="40" step="1" value="20"><span class="val" id="tauV"></span></div><button class="bt" id="lifPlay">멈춤</button></div><div class="insight" id="lifTxt" aria-live="polite"><p></p></div></div>
+<div class="limit"><b>비유의 한계.</b> 인공 뉴런의 출력 0.843을 “84.3% 세기로 쏜다”고 읽으면 안 된다. 쏘는 횟수는 입력의 세기와 새는 시간에 함께 달려 있고, 둘을 짝짓는 것은 이해를 돕는 비유일 뿐이다. 또 초파리 눈 쪽에는 짧은 전기 신호를 쏘지 않고 전압의 오르내림 자체로 전하는 세포도 많다.</div>
+<div class="axes"><div class="on"><b>시간 ✓</b>생물은 쌓고 샌다. 교과서 뉴런은 남기지 않는다</div><div><b>값을 정하는 법</b>아직</div><div><b>연결</b>아직</div><div><b>몸</b>아직</div></div>
+<div class="quiz" data-quiz="lv1"></div>
+<p><b>다음으로.</b> 뉴런 하나의 차이를 보았다. 그런데 초파리 뇌에는 이런 세포가 몇 개나 있을까?</p>
+</div></section>
+
+<section class="level" id="lv2"><div class="wrap">
+<div class="lvh"><div class="hex">2</div><h2>숫자의 크기부터 보기</h2></div>
+<div class="tags"><span class="tag nn">방법: 눈금 바꿔 비교하기</span><span class="tag fly">초파리: 뇌 전체 139,255개</span></div>
+{{FIG:scene_04_lv2}}
+{{say:doc:front:“직원 14만 명”과 “직원 5명”인 회사의 조직도를 같은 종이에 그린다고 생각해 보세요. 모양이 비슷해 보여도 하는 일은 다르겠죠?}}
+<div class="two pair"><div class="box"><span class="tag fly">초파리에서는</span><p>깨알만 한 뇌에 신경세포 139,255개, 그 사이의 시냅스가 약 5,450만 개 있다. {{1}} 세포 하나에 평균 391개꼴이다.</p></div><div class="box"><span class="tag nn">신경망에서는</span><p>강의에서 손으로 그리는 신경망은 뉴런이 몇 개에서 몇십 개다. 원리를 보려고 일부러 작게 그린다.</p></div></div>
+<div class="talk">{{say:robo:chart:지도가 다 있잖아. 그대로 컴퓨터에 옮기면 초파리 완성 아니야?}}{{say:fly:point:지도에는 누가 누구와 이어졌는지만 있어. 얼마나 세게 전하는지도 적혀 있나 봐.}}</div>
+<div class="panel"><h3>직접 해 보기. 눈금을 바꿔 보자</h3><canvas id="cvNum" height="290" aria-label="동물과 모델의 뉴런 수를 비교한 막대그래프"></canvas><div class="ctrl"><div class="group"><button class="bt" data-num="lin" aria-pressed="true">있는 그대로의 길이</button><button class="bt" data-num="log" aria-pressed="false">10배마다 한 눈금</button></div></div><div class="insight" id="numTxt" aria-live="polite"><p></p></div></div>
+<div class="explain"><h3>풀이 — 5,450만은 얼마나 큰가</h3><p>시냅스를 1초에 하나씩 쉬지 않고 세면 5,450만 초가 걸린다. 하루는 86,400초이므로 54,500,000 ÷ 86,400 ≈ 631일, 1년 9개월쯤이다.</p><p><b>해석하면</b> 이 지도는 사람이 눈으로 하나씩 그린 그림이 아니라, 컴퓨터가 찾고 수많은 사람이 고친 결과라는 뜻이다.</p></div>
+<div class="limit"><b>이 단계의 한계.</b> 지도는 구조다. 시냅스 하나가 얼마나 세게 전하는지, 세포가 얼마나 빨리 잊는지는 지도에 적혀 있지 않다. 도로 지도만 보고 교통량을 알 수 없는 것과 같다. 그래서 다음 단계가 필요하다.</div>
+<div class="quiz" data-quiz="lv2"></div>
+</div></section>
+
+<section class="level" id="lv3"><div class="wrap">
+<div class="lvh"><div class="hex">3</div><h2>같은 일을 시켜 보기 — 움직임을 보고 몸을 돌린다</h2></div>
+<div class="tags"><span class="tag nn">방법: 조금 전과 지금을 비교하기</span><span class="tag fly">초파리: 무늬를 따라 돌기</span><span class="tag ax">비교: 시간, 몸</span></div>
+{{FIG:scene_04_lv3}}
+{{say:doc:board:기차에 앉아 있는데 옆 기차가 움직이면 내가 움직이는 것 같죠? 눈에 들어온 움직임으로 내 몸의 방향을 고치는 일, 초파리도 해요.}}
+<div class="two pair"><div class="box"><span class="tag fly">초파리에서는</span><p>둘레의 줄무늬가 오른쪽으로 돌면 초파리도 대체로 오른쪽으로 돈다. 이 반응에는 움직임의 방향을 알아보는 [[T4·T5]] 세포가 필요하다. 두 세포를 멈추게 하면 무늬를 따라 돌지 못한다. {{6}}</p></div><div class="box"><span class="tag nn">모델에서는</span><p>초파리 눈 쪽 회로를 옮긴 모델에게 영상 속 움직임 읽기를 학습시켰다. 방향에 반응하라고 세포마다 일러 주지 않았는데도, 모델 안의 T4와 T5가 방향을 가리게 되었다. {{3}}{{4}}</p></div></div>
+<div class="two"><div class="box why"><h3>왜 이 방법을 쓰나</h3><p>사진 한 장만 보고 공이 어느 쪽으로 가는지 말하기는 어렵다. ① 단계의 교과서 뉴런은 지금 들어온 숫자만 보므로 같은 처지다.</p><p>방향을 알려면 <b>조금 전</b>이 필요하다. 그래서 이웃한 두 눈의 신호를, 하나는 잠깐 붙들어 두었다가 비교한다.</p><p><b>쉽게 말하면</b> 복도 양 끝의 센서 가운데 어느 쪽이 먼저 켜졌는지 보는 일이다.</p></div>
+<div class="box ask"><h3>수학 수식을 어려워하는 조수가 대신 물어봅니다</h3>{{say:asst:shock:“먼저 켜졌다”를 숫자로 어떻게 적어요?}}<p>곱셈의 성질만 쓴다. 둘 다 1일 때만 곱이 1이다.</p><table class="parts"><tr><td>A, B</td><td>왼쪽 눈과 오른쪽 눈에 들어온 빛. 있으면 1, 없으면 0</td></tr><tr><td>조금 전 A × 지금 B</td><td>A가 먼저, B가 나중이면 1</td></tr><tr><td>조금 전 B × 지금 A</td><td>B가 먼저, A가 나중이면 1</td></tr></table><p><b>숫자로 한 번 해 보기</b>: 앞의 것에서 뒤의 것을 뺀다.</p><div class="eq">오른쪽으로 갈 때: 1×1 − 0×0 = <b>1</b><br>왼쪽으로 갈 때: 0×0 − 1×1 = <b>−1</b><br>둘 다 계속 켜져 있을 때: 1×1 − 1×1 = <b>0</b></div>{{say:asst:spark:부호가 방향이네요! 조금 전을 기억하지 않으면 이 계산을 아예 못 하고요.}}</div></div>
+<div class="talk">{{say:robo:calc:기억 없이 지금 보이는 것만 더해도 되지 않아? 밝기 숫자는 다 들어오잖아.}}{{say:fly:magnify:무늬를 왼쪽, 오른쪽으로 바꿔 봐. 네 숫자가 바뀌는지.}}</div>
+<div class="panel"><h3>직접 해 보기. 줄무늬 통 속의 초파리</h3><canvas id="cvOpt" height="360" aria-label="회전하는 줄무늬 통 안에서 몸을 돌리는 초파리 모형"></canvas><div class="ctrl"><div class="group"><span class="glabel">줄무늬</span><button class="bt" data-dir="-1">왼쪽으로</button><button class="bt" data-dir="0">멈춤</button><button class="bt" data-dir="1" aria-pressed="true">오른쪽으로</button></div><div class="group"><span class="glabel">움직임 보는 세포</span><button class="bt" id="t45" aria-pressed="true">켜짐</button></div><button class="bt" id="optPlay">멈춤</button></div><div class="kpis" style="grid-template-columns:repeat(3,1fr)"><div class="kpi g"><b id="optR"></b><span>조금 전과 지금을 비교한 값</span></div><div class="kpi m"><b id="optS"></b><span>지금 밝기만 더한 값 (기억 없음)</span></div><div class="kpi r"><b id="optT"></b><span>몸이 도는 빠르기 (1초에 몇 도)</span></div></div><div class="insight" id="optTxt" aria-live="polite"><p></p></div></div>
+<div class="explain"><h3>풀이 — 모델과 실물을 어떻게 맞대어 보았나</h3><ol><li>초파리 눈 쪽 회로에서 64가지 세포 종류의 연결을 가져와 모델을 만들었다.</li><li>지도에 없는 값만 비워 두고, 짧은 영상에서 움직임을 읽는 과제로 그 값을 맞췄다.</li><li>학습이 끝난 뒤 모델 속 세포의 반응을 살아 있는 초파리에서 잰 기록과 견주었다.</li><li>모델의 예측은 기존 연구 26편의 측정과 맞았다고 논문은 보고한다. {{3}} 세포의 반응을 정답으로 가르친 적은 없다.</li></ol><p><b>해석하면</b> 연결과 할 일을 알면 세포가 어떻게 반응할지 꽤 좁혀 볼 수 있다는 뜻이다. 특별편 3의 모델은 같은 배선도를 쓰고도 학습이 없어서 T4·T5 쪽이 조용했다.</p></div>
+<div class="bridge field"><h3>AI 판단 코너 — 이 요약에서 이상한 곳은?</h3><p>AI에게 이 연구를 요약시켰더니 이렇게 답했다고 해 보자.</p><div class="eq">“초파리 뇌 139,255개 뉴런을 모두 학습시킨 모델이 26편의 실험과 일치했다. 따라서 초파리가 움직임을 보는 원리가 증명되었다.”</div><div class="ctrl"><button class="bt" id="aiBtn" aria-expanded="false">확인할 점 보기</button></div><div id="aiAns" hidden><p>① <b>범위가 틀렸다.</b> 모델은 뇌 전체가 아니라 눈 쪽 회로이고 뉴런은 45,669개다.</p><p>② <b>“모두 학습”이 아니다.</b> 연결은 재어 온 것이고, 학습한 값은 734개다.</p><p>③ <b>“증명”은 지나치다.</b> 실험과 맞는 예측을 냈다는 것과 초파리가 꼭 그렇게 한다는 것은 다르다. 논문에도 맞지 않은 세포가 있다. {{4}}</p></div></div>
+{{say:moa:think:맞혔으면 그게 뇌라는 뜻 아니에요? …아, 같은 답을 내는 길이 여러 개일 수도 있겠네요.}}
+<div class="limit"><b>이 단계의 한계.</b> 위의 줄무늬 통은 두 눈을 비교하는 생각만 남긴 작은 모형이다. 실제 T4·T5의 계산은 더 복잡하고, 실제 초파리는 조건에 따라 무늬와 반대쪽으로 돌기도 한다. {{7}} 그렇다면 모델이 학습한 값과 재어 온 값은 정확히 어떻게 나뉠까?</div>
+<div class="quiz" data-quiz="lv3"></div>
+</div></section>
+
+<section class="level" id="lv4"><div class="wrap">
+<div class="lvh"><div class="hex">4</div><h2>재는 것과 배우는 것</h2></div>
+<div class="tags"><span class="tag nn">방법: 배선은 고정, 모르는 값만 학습</span><span class="tag fly">초파리: 연결 지도에서 잰다</span><span class="tag ax">비교: 값을 정하는 법</span></div>
+{{FIG:scene_04_lv4}}
+{{say:doc:front:새로 산 집의 배관을 고친다고 해 봐요. 도면이 있으면 밸브만 돌려 보면 되지만, 도면이 없으면 벽 속의 관까지 전부 짐작해야 해요.}}
+<div class="two pair"><div class="box"><span class="tag fly">지도에서 잰 것</span><p>누가 누구와 이어지는가, 시냅스가 몇 개인가, 북돋우는 연결인가 누르는 연결인가. 이 모델은 개수 2,355개와 부호 604개를 고정했다. {{4}}</p></div><div class="box"><span class="tag nn">학습으로 정한 것</span><p>시냅스 하나의 힘 604개, 세포 종류마다 쉬는 전압 65개, 새는 데 걸리는 시간 65개. 모두 더하면 734개다. {{3}}{{4}}</p></div></div>
+<div class="two"><div class="box why"><h3>왜 이 방법을 쓰나</h3><p>뉴런 45,669개를 서로 모두 이을 수 있다고 하면 정할 값이 45,669 × 45,669, 약 20억 9천만 개다. 답을 맞히는 조합이 너무 많아서, 어느 것이 실제 회로인지 알 길이 없다.</p><p>연결을 재어 고정하고 같은 종류의 세포가 값을 나눠 쓰게 하면 734개로 줄어든다.</p><p><b>쉽게 말하면</b> 도면을 손에 들고 밸브만 맞추는 일이다.</p></div>
+<div class="box ask"><h3>수학 수식을 어려워하는 조수가 대신 물어봅니다</h3>{{say:asst:shock:연결의 세기는 잰 거예요, 배운 거예요?}}<p>둘을 곱한 것이다. 비례식 y = ax와 같다.</p><table class="parts"><tr><td>시냅스 수</td><td>지도에서 센 값. 바꾸지 않는다</td></tr><tr><td>하나의 힘</td><td>학습으로 정하는 값. 같은 종류의 연결은 같은 값을 쓴다</td></tr><tr><td>부호</td><td>북돋우면 +, 누르면 −. 주로 지도에서 온다</td></tr></table><p><b>숫자로 한 번 해 보기</b> (예시값): 하나의 힘이 0.2이면</p><div class="eq">시냅스 5개, 북돋움: + 5 × 0.2 = <b>1.0</b><br>시냅스 2개, 누름: − 2 × 0.2 = <b>−0.4</b></div>{{say:asst:smile:“5개 대 2개”라는 비율은 지도가 정하고, 전체 크기만 배우는 거군요.}}</div></div>
+<div class="talk">{{say:robo:happy:난 전부 배울래. 정할 수 있는 값이 많으면 더 잘 맞히겠지!}}{{say:fly:point:답은 맞힐 수 있어. 속도 나랑 같은지 봐. 아래에서 둘 다 학습시켜 봐.}}</div>
+<div class="panel"><h3>직접 해 보기. 답이 같으면 속도 같을까</h3><p>입력 10개, 숨은 뉴런 8개, 출력 2개인 작은 ‘진짜 회로’를 하나 정해 두었다. 세 모델은 진짜 회로의 <b>출력만</b> 보고 배운다. 그다음 처음 보는 입력 400개로 출력과 속을 각각 채점한다.</p>
+<div class="ctrl"><div class="group"><span class="glabel">진짜 회로</span><button class="bt" data-toy="1" aria-pressed="true">회로 1</button><button class="bt" data-toy="2">회로 2</button><button class="bt" data-toy="3">회로 3</button></div><button class="bt primary" id="toyRun">학습 시작</button><span class="glabel" id="toyN"></span></div>
+<p class="swipe">그림을 옆으로 밀면 나머지가 보인다.</p><div class="cwrap"><canvas id="cvToy" class="wide" height="330" aria-label="진짜 회로와 세 모델의 숨은 뉴런 활동 비교"></canvas></div>
+<div class="tw"><table class="tb" id="toyTb"><tr><th>모델</th><th>배우는 값</th><th>답 맞히기 (1이 만점)</th><th>속의 닮음 (1이 만점)</th></tr><tr><td><b>전부 배우기</b></td><td>106개</td><td data-c="0a">—</td><td data-c="0b">—</td></tr><tr><td><b>배선은 고정</b></td><td>26개</td><td data-c="1a">—</td><td data-c="1b">—</td></tr><tr><td><b>엉뚱한 배선으로 고정</b></td><td>26개</td><td data-c="2a">—</td><td data-c="2b">—</td></tr></table></div><div class="insight" id="toyTxt" aria-live="polite"><p>학습 시작을 누르면 이 자리에서 실제로 계산한다.</p></div></div>
+<div class="explain"><h3>풀이 — 점수표에 없는 항목</h3><p>‘답 맞히기’는 출력이 진짜와 얼마나 같은지, ‘속의 닮음’은 숨은 뉴런의 오르내림이 진짜와 얼마나 나란한지를 잰 값이다. 전부 배우는 모델에는 뉴런의 순서가 없으므로, 가장 비슷한 짝을 골라 <b>후하게</b> 채점했다.</p><p>전부 배운 모델은 답을 거의 다 맞히고도 속이 다르다. 맞는 배선을 준 모델은 둘 다 높다. 엉뚱한 배선을 준 모델은 답부터 어긋난다. 배선이 있다는 사실보다 <b>맞는 배선인지</b>가 중요하다.</p><p><b>해석하면</b> 시험 점수가 같은 두 모델이 같은 이유로 맞혔다고 볼 수 없다는 뜻이다.</p></div>
+<div class="bridge"><h3>생성 AI로 치면</h3><p>LoRA 같은 미세 조정과 닮은 데가 있다. 큰 모델의 값은 대부분 그대로 두고 적은 수의 값만 새로 배운다.</p><p class="lim">한계: 미세 조정에서 고정한 값은 앞서 데이터로 <b>배운</b> 것이고, 여기서 고정한 배선은 동물에게서 <b>잰</b> 것이다.</p></div>
+<div class="bridge field"><h3>현장에 옮기면</h3><p>공장 설비 모델을 만들 때 배관 연결과 물리 법칙은 도면에서 가져와 고정하고, 마찰이나 마모처럼 모르는 값만 데이터로 맞추는 방식이 있다. 고장이 났을 때 어느 값이 달라졌는지 되물을 수 있다.</p><p class="lim">한계: 도면이 실제와 다르면 고정한 쪽이 오히려 발목을 잡는다.</p></div>
+<div class="limit"><b>이 단계의 한계.</b> 장난감 실험에서는 배선이 완벽하게 맞고 잡음도 없다. 실제 모델에는 부호를 추정한 연결이 있고, 전기 시냅스와 [[신경조절물질]]은 빠져 있다. {{4}} 특히 이 모델의 초파리는 가만히 영상만 본다. 진짜 초파리는 걷는다.</div>
+<div class="axes"><div class="on"><b>시간 ✓</b>생물은 쌓고 샌다. 교과서 뉴런은 남기지 않는다</div><div class="on"><b>값을 정하는 법 ✓</b>개수와 부호는 재고, 하나의 힘은 배운다</div><div><b>연결</b>아직</div><div><b>몸</b>아직</div></div>
+<div class="quiz" data-quiz="lv4"></div>
+</div></section>
+
+<section class="level" id="lv5"><div class="wrap">
+<div class="lvh"><div class="hex">5</div><h2>걷기 시작하면 뇌도 달라진다</h2></div>
+<div class="tags"><span class="tag nn">방법: 신호의 길 따라가기</span><span class="tag fly">초파리: 내려가고, 거치고, 올라온다</span><span class="tag ax">비교: 연결, 몸</span></div>
+{{FIG:scene_04_lv5}}
+{{say:doc:board:본사에서 지시가 내려왔다고 현장이 바로 움직이지는 않죠. 중간에서 조율하고, 현장 소식은 다시 본사로 올라가요. 초파리 몸에서도 비슷한 일이 벌어져요.}}
+<div class="two pair"><div class="box"><span class="tag fly">초파리에서는</span><p>뇌에서 몸통으로 내려가는 세포는 주로 중간 세포에 신호를 건넨다. 근육을 움직이는 세포가 뇌에서 <b>곧바로</b> 받는 몫은 무리별 평균 7%다. 몸에서 뇌로 올라가는 세포도 1,862개 있다. {{8}}</p></div><div class="box"><span class="tag nn">신경망에서는</span><p>처음 배우는 신경망은 입력에서 출력으로 한 방향으로만 흐른다. 되돌아오는 연결을 둔 모델도 있지만, 그 연결도 대개 몸이 아니라 모델 안에서 돈다.</p></div></div>
+<div class="talk">{{say:robo:smile:중간을 왜 거쳐? 곧장 이으면 빠르잖아.}}{{say:fly:clip:다리 여섯 개를 번갈아 디뎌야 하거든. 중간에서 안 맞추면 넘어져. 아래 점을 세어 봐.}}</div>
+<div class="panel"><h3>직접 해 보기 가. 근육 세포가 받는 입력 100몫</h3><p class="swipe">그림을 옆으로 밀면 나머지가 보인다.</p><div class="cwrap"><canvas id="cvWay" class="wide" height="280" aria-label="하강 뉴런, 중간 뉴런, 운동 뉴런, 상승 뉴런 사이의 신호 흐름"></canvas></div><div class="ctrl"><div class="group"><button class="bt" data-way="all" aria-pressed="true">모두 보기</button><button class="bt" data-way="direct">곧바로 내려가는 길</button><button class="bt" data-way="mid">중간을 거치는 길</button><button class="bt" data-way="up">다시 올라가는 길</button></div></div><div class="insight" id="wayTxt" aria-live="polite"><p></p></div></div>
+<div class="panel"><h3>직접 해 보기 나. 초파리가 걸을 때, 뇌와 모델</h3><canvas id="cvWalk" height="300" aria-label="가만히 있을 때, 몸을 손질할 때, 걸을 때의 뇌 활동과 모델 활동 비교"></canvas><div class="ctrl"><div class="group"><button class="bt" data-walk="rest" aria-pressed="true">가만히 있기</button><button class="bt" data-walk="groom">몸 손질하기</button><button class="bt" data-walk="walk">걷기</button></div></div><div class="insight" id="walkTxt" aria-live="polite"><p></p></div></div>
+<div class="explain"><h3>풀이 — 같은 그림을 봐도 걷는 중이면 다르다</h3><p>살아 있는 초파리의 뇌를 거의 통째로 찍은 연구가 있다. 초파리가 걸으면 뇌 전체의 활동이 올라갔고, 몸을 손질할 때는 그렇지 않았다. {{9}} 이런 활동은 눈이나 코로 들어온 자극과 상관없이 나타났다. {{10}}</p><p>③ 단계의 눈 회로 모델에는 몸이 없다. 걷는지 서 있는지 알려 줄 입력이 없으니, 같은 영상을 보면 늘 같은 반응을 낸다.</p><p><b>해석하면</b> 실제 뇌의 활동은 ‘무엇을 보는가’와 ‘지금 무엇을 하는가’가 섞인 결과라는 뜻이다. 모델과 실물을 견줄 때는 동물이 그때 무엇을 하고 있었는지도 함께 적어야 한다.</p></div>
+<div class="limit"><b>이 단계의 한계.</b> 7%는 평균이다. 목이나 날개의 일부 근육 세포는 뇌에서 곧바로 받는 몫이 20%를 넘고, 많게는 60%쯤 된다. {{8}} 그리고 다리의 무게와 바닥의 마찰은 아직 다루지 않았다. 몸을 가진 모델은 다음 편의 주제다.</div>
+<div class="axes"><div class="on"><b>시간 ✓</b>생물은 쌓고 샌다. 교과서 뉴런은 남기지 않는다</div><div class="on"><b>값을 정하는 법 ✓</b>개수와 부호는 재고, 하나의 힘은 배운다</div><div class="on"><b>연결 ✓</b>중간을 거치고 되돌아온다</div><div class="on" style="border-style:dashed"><b>몸 — 절반</b>걸으면 뇌도 바뀐다. 무게와 마찰은 다음 편</div></div>
+<div class="quiz" data-quiz="lv5"></div>
+</div></section>
+
+<section class="level" id="duel"><div class="wrap"><h2>대결 — 답을 맞힌 두 모델, 진짜 회로를 더 닮은 쪽은?</h2>
+<p>④ 단계에서 보지 않은 새 회로 다섯 개로 겨룬다. 둘 다 출력만 보고 배우고, 숨은 뉴런이 진짜와 얼마나 나란히 움직이는지로 판정한다.</p>
+<div class="panel duel"><div class="vs"><div class="box"><span id="dF">{{img:fly:point:192}}</span><h3>초파리 연구원</h3><p>“배선은 재어 온 걸 써. 배울 값은 26개면 돼.”</p></div><div class="mid">VS</div><div class="box"><span id="dR">{{img:robo:coin:192}}</span><h3>주판봇</h3><p>“값 106개를 전부 배운다. 많을수록 유리하지.”</p></div></div>
+<div class="ctrl"><span class="glabel">먼저 맞혀 보기</span><button class="bt" data-bet="fly" aria-pressed="false">초파리가 더 닮는다</button><button class="bt" data-bet="robo" aria-pressed="false">주판봇이 더 닮는다</button><button class="bt primary" id="dRun">결과 보기</button><button class="bt" id="dClose" hidden>다시 닫기</button></div>
+<div id="dOut" hidden aria-live="polite"></div></div></div></section>
+
+<section class="level" id="sum"><div class="wrap"><h2>정리 — 네 가지로 본 실제 초파리와 모델</h2>
+<div class="tw"><table class="tb"><tr><th>비교</th><th>실제 초파리</th><th>교과서 신경망</th><th>배선도에 학습을 더한 모델</th></tr><tr><td><b>시간</b></td><td>신호가 쌓이고 샌다</td><td>입력 한 벌에 답 하나, 남기지 않는다</td><td>전압이 쌓이고 샌다. 짧은 전기 신호는 쏘지 않는다</td></tr><tr><td><b>값을 정하는 법</b></td><td>발생 과정과 경험이 함께 만든다</td><td>연결 세기를 학습으로 정한다</td><td>개수와 부호는 재고, 하나의 힘 등 734개를 배운다</td></tr><tr><td><b>연결</b></td><td>중간을 거치고 되돌아온다</td><td>대개 한 방향</td><td>재어 온 연결대로, 되돌아오는 길도 있다</td></tr><tr><td><b>몸</b></td><td>걸으면 뇌 전체의 활동이 바뀐다</td><td>없다</td><td>없다. 가만히 영상만 본다</td></tr></table></div>
+<div class="explain"><h3>박사의 한 줄</h3><p style="font-size:19px"><b>“같다, 다르다”가 아니라 “같은 일을 시켰더니 여기까지 같고 여기부터 달랐다”로 말한다.</b></p></div>
+<div class="limit"><b>비유의 한계.</b> 인공 뉴런은 생물 뉴런에서 뼈대를 빌려 왔지만 뇌의 복사본이 아니다. 연결 지도만으로 뇌가 되살아나는 것도 아니다. 이 페이지의 비교는 초파리 한 종, 그중에서도 주로 눈 쪽 회로의 이야기다.</div>
+<h3 style="margin-top:34px">다음 편 예고 — 몸이 있는 초파리</h3>
+<p>실제 암컷 초파리를 정밀 촬영해 만든 몸 모형이 공개되어 있다. 보고, 냄새 맡고, 발을 붙이며 울퉁불퉁한 땅을 걷는다. {{11}} 비어 있는 ‘몸’ 항목은 그때 채운다.</p>
+<h3 style="margin-top:34px">직접 들여다볼 곳</h3>
+<div class="links"><a href="https://codex.flywire.ai/"><b>FlyWire Codex</b><span>초파리 뇌의 세포와 연결을 찾아보는 공개 화면</span></a><a href="https://github.com/TuragaLab/flyvis"><b>flyvis</b><span>③·④ 단계의 눈 회로 모델. 브라우저 실습 노트가 있다</span></a><a href="https://github.com/NeLy-EPFL/flygym"><b>FlyGym</b><span>몸을 가진 초파리 모형. 다음 편의 재료</span></a><a href="https://adminmrobo.github.io/neuralink_animal_brain_ai/"><b>뉴럴링크와 동물의 뇌</b><span>동물 뇌와 칩, 자율주행을 함께 보는 연구실 페이지</span></a></div>
+<h3 style="margin-top:34px">같이 보기 — 초파리 특별편</h3>
+<div class="links"><a href="https://adminmrobo.github.io/AI_Model_Review_Fruit_fly_special/1_fruitfly_brain_deep_learning.html"><b>특별편 1 · 초파리 뇌 탐사</b><span>교과서 뉴런이 여러 층으로 커지는 과정</span></a><a href="https://adminmrobo.github.io/AI_Model_Review_Fruit_fly_special/3_fruitfly_minecraft_connectome.html"><b>특별편 3 · 마인크래프트 속 초파리 뇌</b><span>학습 없이 배선도만으로 움직이는 모델</span></a></div>
+</div></section>
+
+<section id="outro"><div class="wrap"><h2>연구실 문을 닫으며</h2>{{FIG:scene_04_outro}}
+{{say:doc:verdict:오늘의 판은 정리됐어요. 모델이 맞혔다는 말을 들으면, 속도 물어보세요. “무엇을 재었고 무엇을 배웠나요?”}}
+{{say:asst:proud:네 가지 가운데 세 가지를 채우고, ‘몸’은 절반만 적어 두었어요.}}
+{{say:robo:sigh:답만 맞히면 되는 줄 알았는데… 이번 판은 손절. 다음엔 도면부터 챙긴다.}}
+{{say:fly:coffee:…그런데 나는 걸어 다니는데. 그 모델, 다리는 언제 만들어 줄 거야?}}
+</div></section>
+<footer><div class="wrap"><p><b>글 · 안상선</b> (<a href="https://www.ahnboat.xyz">www.ahnboat.xyz</a>) · (주)M-Robo 대표</p>
+<h3>출처</h3><ol id="refs">{{REFS}}</ol>
+<h3>이 페이지의 예시값과 설명용 모형</h3><ul><li>① 단계의 전압 모형: 새는 시간 20ms, 신호 하나에 10mV는 계산하기 쉽게 고른 값이다.</li><li>③ 단계의 줄무늬 통: 이웃한 두 눈을 비교하는 생각만 남긴 모형이다. 몸이 도는 정도는 보기 좋게 맞췄다.</li><li>④ 단계와 대결: 진짜 회로까지 모두 만들어 낸 장난감 자료다. 논문의 모델이나 결과를 다시 계산한 것이 아니다.</li><li>⑤ 단계의 뇌 그림: 활동이 오르는지 아닌지 방향만 나타낸 도식이다.</li></ul>
+<p>연구실 캐릭터의 이름과 그림은 저작권자의 허락 없이 사용할 수 없다.</p></div></footer>
+<div id="tip" role="tooltip"></div><div id="study" aria-live="off">읽은 곳 <b id="stR">0</b>% · 퀴즈 <b id="stQ">0</b>/<span id="stN">0</span></div>

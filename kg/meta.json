@@ -1,0 +1,41 @@
+{
+ "title": "실제 초파리와 우리가 그린 뉴런",
+ "number": "04",
+ "series": "딥러닝 A to Z · 초파리 특별편",
+ "date": "2027-01-01",
+ "version": "1.0",
+ "language": [
+  "ko"
+ ],
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:method/connectome-constrained-network",
+  "lab:concept/connectome",
+  "lab:method/leaky-integrate-and-fire",
+  "lab:method/delayed-comparison",
+  "lab:concept/behavioral-state"
+ ],
+ "basedOn": [
+  "lappalainen2024connectome",
+  "dorkenwald2024neuronal",
+  "aimon2019fast"
+ ],
+ "educationalLevel": "입문",
+ "learningResourceType": "interactive explainer",
+ "license": "",
+ "url": "https://adminmrobo.github.io/fruitfly_special_04/",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "https://adminmrobo.github.io/AI_Model_Review_Fruit_fly_special/",
+ "suggestedCitation": "안상선 (2027). 실제 초파리와 우리가 그린 뉴런. 딥러닝 A to Z · 초파리 특별편 4, v1.0."
+}

@@ -1,0 +1,36 @@
+{
+  "series_ko": "딥러닝 A to Z · 초파리 특별편",
+  "title_ko": "실제 초파리와 우리가 그린 뉴런",
+  "site_title": "실제 초파리와 우리가 그린 뉴런 · 초파리 특별편 4",
+  "site_url": "https://adminmrobo.github.io/fruitfly_special_04/",
+  "updated": "2027-01-01",
+  "ontology": {
+    "pages": [
+      {
+        "path": "index.html",
+        "kg": true,
+        "export": true
+      }
+    ],
+    "files": [
+      "kg/kg.json",
+      "kg/refs.json",
+      "kg/meta.json"
+    ]
+  },
+  "i18n": {
+    "langs": [
+      "ko"
+    ],
+    "pages": {
+      "ko": 1
+    },
+    "readme_langs": [
+      "ko"
+    ]
+  },
+  "languages": [
+    "ko"
+  ],
+  "items": []
+}
