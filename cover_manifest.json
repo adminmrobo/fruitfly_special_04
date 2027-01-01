@@ -32,5 +32,197 @@
   "languages": [
     "ko"
   ],
-  "items": []
+  "items": [
+    {
+      "id": "cover_04",
+      "role": "cover",
+      "path": "assets/img/cover_04.webp",
+      "size": [
+        1600,
+        900
+      ],
+      "characters": [
+        "doc",
+        "asst",
+        "fly",
+        "jupanbot",
+        "sia",
+        "moa",
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "robot": "jupanbot-v2",
+      "prompt_en": "Website top cover illustration, wide 16:9.\nArt style (required): 16-bit RPG style pixel art rendered natively at high resolution with small, dense pixels (NOT a small image blown up into big square blocks), rich detail in faces, hair, hands, clothes and props, bold dark outline, 2-3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look. Bright daytime laboratory with white walls and large windows, soft natural light, small lavender, mint and pink accents. Match the attached reference characters exactly.\nAttached references, in order: image 1 = the Professor; image 2 = Assistant Haru; image 3 = top: the fruit fly researcher; bottom: the abacus robot; image 4 = left: Intern Sia; right: Intern Moa; image 5 = left to right: X1, X2, X3. Reference sheets show characters side by side or in several views only to fix their design; draw each character once, and only the characters described below.\nProfessor: adult man drawn as a chibi pixel sprite, thin teal rectangular glasses, spiky black hair with one white streak, small ponytail at the back, white lab coat over black vest and tie.\nAssistant Haru: adult woman in her early twenties drawn as a chibi pixel sprite, long pink hair with two round buns and a navy streak, blue eyes, white lab coat over lavender hoodie, jeans.\nFruit fly researcher: anthropomorphic fruit fly, black body, big red compound eyes, blue helmet with a gold stripe and pink and blue cables, white lab coat over a black vest, black gloves, transparent wings, the smallest of the group.\nAbacus robot: boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes and mouth, short antenna topped with a red-brown abacus bead, gray segmented arms, two small tank treads, holding a wooden abacus.\nIntern Sia: calm adult woman in her early twenties drawn as a chibi pixel sprite, long straight jet-black hair with side-swept bangs, no headdress, gray eyes, small silver drop earrings, charcoal-black long-sleeved maid-style dress, large gray bow, long white frilled apron.\nIntern Moa: gentle adult woman in her early twenties drawn as a chibi pixel sprite, long ash-beige wavy hair, white frilled headband with a ribbon over the left ear, amber-brown eyes, red and navy plaid bow tie, camel knit cardigan, white frilled apron, black skirt.\nX1: cute solid dark navy-black silhouette with a ponytail and a pink ribbon, two white dot eyes, pink blush pixels, not scary.\nX2: cute solid dark navy-black silhouette with a beret and round teal glasses, two white dot eyes, pink blush pixels, not scary.\nX3: small cute solid dark navy-black silhouette with a cat-ear hood and two yellow bells, two white dot eyes, pink blush pixels, not scary.\nRelative heights: professor tallest, then Haru, Sia, Moa, then X2, X1, the robot, X3, and the fruit fly researcher smallest (draw only the characters described).\nScene: The fruit fly researcher on the left, facing right, proudly but nervously unrolls a large glowing map of a fly brain (a butterfly-shaped cloud of magenta and green dots joined by fine lines) across a white lab table. The abacus robot on the right, facing left, compares it with a tiny board showing only five circles joined by lines. The professor stands behind the table in the center, leaning in with delight; Haru stands beside him holding a clipboard. Light falls on the brain map. Keep every face and hand inside the central safe area (12 percent side margins, 10 percent top, 18 percent bottom); bottom-left corner plain and bright. Mood: curious, friendly rivalry, before any result. On the far left behind the fruit fly researcher, Sia and X1 look at the brain map; on the far right behind the robot, Moa and X2 look at the small board; X3 peeks over the middle of the table between them. All nine characters are visible and none is cropped.\nAll characters are adults; the chibi proportions are only the pixel-sprite style of the references. Fully clothed, calm educational scene for adult readers. Not resembling any real person or famous character; no text, letters, numbers or logos in the image.",
+      "source_of": null,
+      "status": "ok"
+    },
+    {
+      "id": "scene_04_lv1",
+      "role": "scene",
+      "path": "assets/img/scene_04_lv1.webp",
+      "size": [
+        1200,
+        800
+      ],
+      "characters": [
+        "fly",
+        "jupanbot",
+        "sia",
+        "x1"
+      ],
+      "robot": "jupanbot-v2",
+      "prompt_en": "Illustration, wide 3:2.\nArt style (required): 16-bit RPG style pixel art rendered natively at high resolution with small, dense pixels (NOT a small image blown up into big square blocks), rich detail in faces, hair, hands, clothes and props, bold dark outline, 2-3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look. Bright daytime laboratory with white walls and large windows, soft natural light, small lavender, mint and pink accents. Match the attached reference characters exactly.\nAttached references, in order: image 1 = the fruit fly researcher; image 2 = the abacus robot; image 3 = Intern Sia; image 4 = X1; image 5 = the finished cover, for art style and color only; do not copy its composition. Reference sheets show characters side by side or in several views only to fix their design; draw each character once, and only the characters described below.\nFruit fly researcher: anthropomorphic fruit fly, black body, big red compound eyes, blue helmet with a gold stripe and pink and blue cables, white lab coat over a black vest, black gloves, transparent wings, the smallest of the group.\nAbacus robot: boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes and mouth, short antenna topped with a red-brown abacus bead, gray segmented arms, two small tank treads, holding a wooden abacus.\nIntern Sia: calm adult woman in her early twenties drawn as a chibi pixel sprite, long straight jet-black hair with side-swept bangs, no headdress, gray eyes, small silver drop earrings, charcoal-black long-sleeved maid-style dress, large gray bow, long white frilled apron.\nX1: cute solid dark navy-black silhouette with a ponytail and a pink ribbon, two white dot eyes, pink blush pixels, not scary.\nRelative heights: professor tallest, then Haru, Sia, Moa, then X2, X1, the robot, X3, and the fruit fly researcher smallest (draw only the characters described).\nScene: Two water basins on a lab bench. Left: a small basin with a tiny leak at the bottom, two drops falling close together so the water reaches a red line and a green spark jumps out; the fruit fly researcher watches with arms crossed. Right: a dry tray where two beads are simply pushed together on an abacus; the robot points at it confidently. Beside the left basin Sia watches the drops while X1 taps the rhythm on the bench.\nAll characters are adults; the chibi proportions are only the pixel-sprite style of the references. Fully clothed, calm educational scene for adult readers. Not resembling any real person or famous character; no text, letters, numbers or logos in the image.",
+      "source_of": null,
+      "status": "ok"
+    },
+    {
+      "id": "scene_04_lv2",
+      "role": "scene",
+      "path": "assets/img/scene_04_lv2.webp",
+      "size": [
+        1200,
+        800
+      ],
+      "characters": [
+        "asst",
+        "jupanbot",
+        "moa",
+        "x2"
+      ],
+      "robot": "jupanbot-v2",
+      "prompt_en": "Illustration, wide 3:2.\nArt style (required): 16-bit RPG style pixel art rendered natively at high resolution with small, dense pixels (NOT a small image blown up into big square blocks), rich detail in faces, hair, hands, clothes and props, bold dark outline, 2-3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look. Bright daytime laboratory with white walls and large windows, soft natural light, small lavender, mint and pink accents. Match the attached reference characters exactly.\nAttached references, in order: image 1 = Assistant Haru; image 2 = the abacus robot; image 3 = Intern Moa; image 4 = X2; image 5 = the finished cover, for art style and color only; do not copy its composition. Reference sheets show characters side by side or in several views only to fix their design; draw each character once, and only the characters described below.\nAssistant Haru: adult woman in her early twenties drawn as a chibi pixel sprite, long pink hair with two round buns and a navy streak, blue eyes, white lab coat over lavender hoodie, jeans.\nAbacus robot: boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes and mouth, short antenna topped with a red-brown abacus bead, gray segmented arms, two small tank treads, holding a wooden abacus.\nIntern Moa: gentle adult woman in her early twenties drawn as a chibi pixel sprite, long ash-beige wavy hair, white frilled headband with a ribbon over the left ear, amber-brown eyes, red and navy plaid bow tie, camel knit cardigan, white frilled apron, black skirt.\nX2: cute solid dark navy-black silhouette with a beret and round teal glasses, two white dot eyes, pink blush pixels, not scary.\nRelative heights: professor tallest, then Haru, Sia, Moa, then X2, X1, the robot, X3, and the fruit fly researcher smallest (draw only the characters described).\nScene: A very tall wall covered by an immense map of countless tiny connected dots reaching up to the ceiling; Haru looks up at it from below, amazed. Beside it, on a small easel at robot height, a drawing of only five dots joined by lines; the abacus robot stands next to the easel, its eyes wide round. Moa crouches by the small easel smiling; X2 holds up five fingers.\nAll characters are adults; the chibi proportions are only the pixel-sprite style of the references. Fully clothed, calm educational scene for adult readers. Not resembling any real person or famous character; no text, letters, numbers or logos in the image.",
+      "source_of": null,
+      "status": "ok"
+    },
+    {
+      "id": "scene_04_lv3",
+      "role": "scene",
+      "path": "assets/img/scene_04_lv3.webp",
+      "size": [
+        1200,
+        800
+      ],
+      "characters": [
+        "fly",
+        "asst",
+        "sia",
+        "x1"
+      ],
+      "prompt_en": "Illustration, wide 3:2.\nArt style (required): 16-bit RPG style pixel art rendered natively at high resolution with small, dense pixels (NOT a small image blown up into big square blocks), rich detail in faces, hair, hands, clothes and props, bold dark outline, 2-3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look. Bright daytime laboratory with white walls and large windows, soft natural light, small lavender, mint and pink accents. Match the attached reference characters exactly.\nAttached references, in order: image 1 = the fruit fly researcher; image 2 = Assistant Haru; image 3 = Intern Sia; image 4 = X1; image 5 = the finished cover, for art style and color only; do not copy its composition. Reference sheets show characters side by side or in several views only to fix their design; draw each character once, and only the characters described below.\nFruit fly researcher: anthropomorphic fruit fly, black body, big red compound eyes, blue helmet with a gold stripe and pink and blue cables, white lab coat over a black vest, black gloves, transparent wings, the smallest of the group.\nAssistant Haru: adult woman in her early twenties drawn as a chibi pixel sprite, long pink hair with two round buns and a navy streak, blue eyes, white lab coat over lavender hoodie, jeans.\nIntern Sia: calm adult woman in her early twenties drawn as a chibi pixel sprite, long straight jet-black hair with side-swept bangs, no headdress, gray eyes, small silver drop earrings, charcoal-black long-sleeved maid-style dress, large gray bow, long white frilled apron.\nX1: cute solid dark navy-black silhouette with a ponytail and a pink ribbon, two white dot eyes, pink blush pixels, not scary.\nRelative heights: professor tallest, then Haru, Sia, Moa, then X2, X1, the robot, X3, and the fruit fly researcher smallest (draw only the characters described).\nScene: The fruit fly researcher stands at the center of a round turntable inside a large open drum with vertical black and white stripes. The drum turns to the right, shown by the researcher leaning and turning the body to the right, coat and cables swinging. Haru stands outside the drum, hand on a big plain lever, watching. Outside the drum Sia takes notes and X1 spins along on tiptoe.\nAll characters are adults; the chibi proportions are only the pixel-sprite style of the references. Fully clothed, calm educational scene for adult readers. Not resembling any real person or famous character; no text, letters, numbers or logos in the image.",
+      "source_of": null,
+      "status": "ok"
+    },
+    {
+      "id": "scene_04_lv4",
+      "role": "scene",
+      "path": "assets/img/scene_04_lv4.webp",
+      "size": [
+        1200,
+        800
+      ],
+      "characters": [
+        "fly",
+        "jupanbot",
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "robot": "jupanbot-v2",
+      "prompt_en": "Illustration, wide 3:2.\nArt style (required): 16-bit RPG style pixel art rendered natively at high resolution with small, dense pixels (NOT a small image blown up into big square blocks), rich detail in faces, hair, hands, clothes and props, bold dark outline, 2-3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look. Bright daytime laboratory with white walls and large windows, soft natural light, small lavender, mint and pink accents. Match the attached reference characters exactly.\nAttached references, in order: image 1 = the fruit fly researcher; image 2 = the abacus robot; image 3 = left to right: X1, X2, X3; image 4 = the finished cover, for art style and color only; do not copy its composition. Reference sheets show characters side by side or in several views only to fix their design; draw each character once, and only the characters described below.\nFruit fly researcher: anthropomorphic fruit fly, black body, big red compound eyes, blue helmet with a gold stripe and pink and blue cables, white lab coat over a black vest, black gloves, transparent wings, the smallest of the group.\nAbacus robot: boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes and mouth, short antenna topped with a red-brown abacus bead, gray segmented arms, two small tank treads, holding a wooden abacus.\nX1: cute solid dark navy-black silhouette with a ponytail and a pink ribbon, two white dot eyes, pink blush pixels, not scary.\nX2: cute solid dark navy-black silhouette with a beret and round teal glasses, two white dot eyes, pink blush pixels, not scary.\nX3: small cute solid dark navy-black silhouette with a cat-ear hood and two yellow bells, two white dot eyes, pink blush pixels, not scary.\nRelative heights: professor tallest, then Haru, Sia, Moa, then X2, X1, the robot, X3, and the fruit fly researcher smallest (draw only the characters described).\nScene: Two workbenches side by side, each with a glass box of pipes that lets out the same bright green light. Left: the fruit fly researcher holds an unrolled blueprint with plain line drawings and turns one small valve; the pipes inside are neat. Right: the abacus robot is surrounded by a tangled mess of pipes connected everywhere, looking proud. The light coming out of both boxes is identical. X1 helps hold the blueprint on the left; X2 is half hidden in the tangled pipes on the right; X3 sits between the two boxes comparing them.\nAll characters are adults; the chibi proportions are only the pixel-sprite style of the references. Fully clothed, calm educational scene for adult readers. Not resembling any real person or famous character; no text, letters, numbers or logos in the image.",
+      "source_of": null,
+      "status": "ok"
+    },
+    {
+      "id": "scene_04_lv5",
+      "role": "scene",
+      "path": "assets/img/scene_04_lv5.webp",
+      "size": [
+        1200,
+        800
+      ],
+      "characters": [
+        "fly",
+        "doc",
+        "moa",
+        "x1",
+        "x2"
+      ],
+      "prompt_en": "Illustration, wide 3:2.\nArt style (required): 16-bit RPG style pixel art rendered natively at high resolution with small, dense pixels (NOT a small image blown up into big square blocks), rich detail in faces, hair, hands, clothes and props, bold dark outline, 2-3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look. Bright daytime laboratory with white walls and large windows, soft natural light, small lavender, mint and pink accents. Match the attached reference characters exactly.\nAttached references, in order: image 1 = the fruit fly researcher; image 2 = the Professor; image 3 = Intern Moa; image 4 = left to right: X1, X2, X3; image 5 = the finished cover, for art style and color only; do not copy its composition. Reference sheets show characters side by side or in several views only to fix their design; draw each character once, and only the characters described below.\nFruit fly researcher: anthropomorphic fruit fly, black body, big red compound eyes, blue helmet with a gold stripe and pink and blue cables, white lab coat over a black vest, black gloves, transparent wings, the smallest of the group.\nProfessor: adult man drawn as a chibi pixel sprite, thin teal rectangular glasses, spiky black hair with one white streak, small ponytail at the back, white lab coat over black vest and tie.\nX1: cute solid dark navy-black silhouette with a ponytail and a pink ribbon, two white dot eyes, pink blush pixels, not scary.\nX2: cute solid dark navy-black silhouette with a beret and round teal glasses, two white dot eyes, pink blush pixels, not scary.\nIntern Moa: gentle adult woman in her early twenties drawn as a chibi pixel sprite, long ash-beige wavy hair, white frilled headband with a ribbon over the left ear, amber-brown eyes, red and navy plaid bow tie, camel knit cardigan, white frilled apron, black skirt.\nRelative heights: professor tallest, then Haru, Sia, Moa, then X2, X1, the robot, X3, and the fruit fly researcher smallest (draw only the characters described).\nScene: The fruit fly researcher walks briskly on a small treadmill; above, a large monitor shows a butterfly-shaped cloud of dots glowing bright green all over. Next to it a second, smaller monitor shows a similar cloud that stays dim, standing on a desk with no body attached. The professor points from the walking legs to the bright monitor. X1 marches in place next to the treadmill; Moa and X2 look at the dim monitor, puzzled.\nAll characters are adults; the chibi proportions are only the pixel-sprite style of the references. Fully clothed, calm educational scene for adult readers. Not resembling any real person or famous character; no text, letters, numbers or logos in the image.",
+      "source_of": null,
+      "status": "ok"
+    },
+    {
+      "id": "scene_04_outro",
+      "role": "scene",
+      "path": "assets/img/scene_04_outro.webp",
+      "size": [
+        1200,
+        800
+      ],
+      "characters": [
+        "doc",
+        "asst",
+        "fly",
+        "jupanbot",
+        "sia",
+        "moa",
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "robot": "jupanbot-v2",
+      "prompt_en": "Illustration, wide 3:2.\nArt style (required): 16-bit RPG style pixel art rendered natively at high resolution with small, dense pixels (NOT a small image blown up into big square blocks), rich detail in faces, hair, hands, clothes and props, bold dark outline, 2-3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look. Bright daytime laboratory with white walls and large windows, soft natural light, small lavender, mint and pink accents. Match the attached reference characters exactly.\nAttached references, in order: image 1 = top: the Professor; bottom: Assistant Haru; image 2 = top: the fruit fly researcher; bottom: the abacus robot; image 3 = left: Intern Sia; right: Intern Moa; image 4 = left to right: X1, X2, X3; image 5 = the finished cover, for art style and color only; do not copy its composition. Reference sheets show characters side by side or in several views only to fix their design; draw each character once, and only the characters described below.\nProfessor: adult man drawn as a chibi pixel sprite, thin teal rectangular glasses, spiky black hair with one white streak, small ponytail at the back, white lab coat over black vest and tie.\nAssistant Haru: adult woman in her early twenties drawn as a chibi pixel sprite, long pink hair with two round buns and a navy streak, blue eyes, white lab coat over lavender hoodie, jeans.\nFruit fly researcher: anthropomorphic fruit fly, black body, big red compound eyes, blue helmet with a gold stripe and pink and blue cables, white lab coat over a black vest, black gloves, transparent wings, the smallest of the group.\nAbacus robot: boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes and mouth, short antenna topped with a red-brown abacus bead, gray segmented arms, two small tank treads, holding a wooden abacus.\nIntern Sia: calm adult woman in her early twenties drawn as a chibi pixel sprite, long straight jet-black hair with side-swept bangs, no headdress, gray eyes, small silver drop earrings, charcoal-black long-sleeved maid-style dress, large gray bow, long white frilled apron.\nIntern Moa: gentle adult woman in her early twenties drawn as a chibi pixel sprite, long ash-beige wavy hair, white frilled headband with a ribbon over the left ear, amber-brown eyes, red and navy plaid bow tie, camel knit cardigan, white frilled apron, black skirt.\nX1: cute solid dark navy-black silhouette with a ponytail and a pink ribbon, two white dot eyes, pink blush pixels, not scary.\nX2: cute solid dark navy-black silhouette with a beret and round teal glasses, two white dot eyes, pink blush pixels, not scary.\nX3: small cute solid dark navy-black silhouette with a cat-ear hood and two yellow bells, two white dot eyes, pink blush pixels, not scary.\nRelative heights: professor tallest, then Haru, Sia, Moa, then X2, X1, the robot, X3, and the fruit fly researcher smallest (draw only the characters described).\nScene: Late afternoon sunlight in the lab. In front, the fruit fly researcher holds a coffee cup and looks down at its own legs, then at a small model brain on the table that has no legs. Behind, the abacus robot carefully rolls up a blueprint, humbled but fine; Haru writes on a clipboard, smiling; the professor nods with arms crossed. Moa serves tea, Sia dozes on a chair, X1 and X2 tap the table together, X3 sits beside the model brain.\nAll characters are adults; the chibi proportions are only the pixel-sprite style of the references. Fully clothed, calm educational scene for adult readers. Not resembling any real person or famous character; no text, letters, numbers or logos in the image.",
+      "source_of": null,
+      "status": "ok"
+    },
+    {
+      "id": "og_04",
+      "role": "og",
+      "path": "assets/img/og_04.jpg",
+      "size": [
+        1200,
+        630
+      ],
+      "characters": [
+        "doc",
+        "asst",
+        "fly",
+        "jupanbot",
+        "sia",
+        "moa",
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "robot": "jupanbot-v2",
+      "prompt_en": "",
+      "source_of": "cover_04",
+      "status": "ok"
+    },
+    {
+      "id": "thumb_04",
+      "role": "thumb",
+      "path": "assets/img/thumb_04.webp",
+      "size": [
+        600,
+        400
+      ],
+      "characters": [
+        "doc",
+        "asst",
+        "fly",
+        "jupanbot",
+        "sia",
+        "moa",
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "robot": "jupanbot-v2",
+      "prompt_en": "",
+      "source_of": "cover_04",
+      "status": "ok"
+    }
+  ]
 }

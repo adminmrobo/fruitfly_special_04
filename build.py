@@ -47,7 +47,7 @@ assert '{{' not in body, re.findall(r'\{\{.{0,40}', body)
 app = app.replace('__GLOSS__', json.dumps(GL, ensure_ascii=False))
 T = '실제 초파리와 우리가 그린 뉴런 | 초파리 특별편 4'; D = '초파리의 실제 신경 회로와 신경망 모델에게 같은 일을 시켜 놓고 시간, 값을 정하는 법, 연결, 몸 네 가지로 비교하는 해설. 글 안상선.'; U = 'https://adminmrobo.github.io/fruitfly_special_04/'
 pxfix = rd('src/pxfix.html')
-og = '<meta property="og:image" content="%sassets/img/og_04.%s">' % (U, 'webp' if os.path.exists(os.path.join(R, 'assets/img/og_04.webp')) else 'png')
+og = '<meta property="og:image" content="%sassets/img/og_04.jpg">' % U
 head = '''<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>%s</title><meta name="description" content="%s"><meta name="author" content="안상선"><meta name="ahnboat:skill" content="ai-lab-explainer-plain 1.6">
